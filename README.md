@@ -1,6 +1,6 @@
 # Icelauch Releases — Kênh Tải Xuống Chính Thức (Windows, Android & Android TV)
 
-**Phiên bản mới nhất:** `v1.2.17` (`versionCode 33`)
+**Phiên bản mới nhất:** `v1.2.18` (`versionCode 34`)
 
 👉 **[Tải Bản Cài Đặt Mới Nhất Tại Trang Releases](https://github.com/NguyenDacTung/icelauch-releases/releases/latest)**
 
@@ -9,8 +9,8 @@
 ## 📦 Danh Sách Phiên Bản Phát Hành (Hỗ Trợ Tự Động Cập Nhật Riêng Từng Bản)
 
 ### 🖥️ Windows PC (64-bit)
-- **`Icelauch-Setup-1.2.17.exe`** — Bản cài đặt đầy đủ (NSIS), tự động tạo shortcut và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.17.exe`** — Bản di động chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.18.exe`** — Bản cài đặt đầy đủ (NSIS), tự động tạo shortcut và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.18.exe`** — Bản di động chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe`** — Bản siêu nhẹ (Rust/Tauri v2, ~12MB), khởi động tức thì, tự động cập nhật riêng theo kênh Lite (`latest-lite.json`).
 
 ### 📱 Android Smartphone & Tablet
@@ -23,9 +23,14 @@
 
 ---
 
-## ✨ Điểm Nổi Bật Trong Phiên Bản `v1.2.17`
+## ✨ Điểm Nổi Bật Trong Phiên Bản `v1.2.18`
 
-- **Kho Phim, Nhạc & Video Đa Nguồn (`Ice ADM`, `Ice KKP1`, `Ice NC`, `Ice YTM`, `Ice YTB`):** Chuyển nguồn mượt mà ngay trong giao diện Phim/Nhạc trên cả PC và Điện thoại, tùy chọn mật độ phim mỗi trang (với nguồn hỗ trợ), tự động lọc ẩn nội dung 18+.
-- **Danh Sách Phát Riêng Từng Nguồn & Đồng Bộ Cloud:** Hỗ trợ tạo/sửa/xóa danh sách phát độc lập cho `Ice KKP1`, `Ice NC`, `Ice YTM` kèm đầy đủ nút phát tuần tự, ngẫu nhiên, lặp lại, chuyển bài/phim và tự động nhớ tập đang xem dở — đồng bộ tức thời theo từng hồ sơ người dùng giữa PC và Điện thoại.
-- **Trải Nghiệm `Ice YTB` Không Quảng Cáo & Đăng Nhập 1-Chạm:** Hỗ trợ phát video 720p/1080p/2K/4K, Shorts 9:16 toàn màn hình mượt mà; đăng nhập tài khoản 1 chạm bằng mã kích hoạt thiết bị TV (QR + Sao chép mã + Mở trình duyệt xác nhận trên Mobile) và đồng bộ lịch sử xem giữa PC và Điện thoại.
-- **Thu Nhỏ Thanh Phát Nhạc Thành Mini-Pill & Tự Phát Tiếp Khi Thoát Phim:** Thu gọn thanh phát nhạc thành nút nhỏ ở góc dưới bên phải (kéo trượt dọc mép phải trên điện thoại), đồng bộ theo **9 giao diện Celestial**, giữ nguyên mốc thời gian đang nghe và tự động phát tiếp khi thoát trang xem phim.
+- **Lịch Sử Xem Phim Riêng Từng Nguồn (`Ice KKP1` & `Ice NC` — FIFO 10 Phim/Nguồn):** Bổ sung nút **Lịch sử** ngay cạnh Danh sách phát trên cả PC và Điện thoại, tự động lưu tối đa 10 phim gần nhất cho từng nguồn độc lập (đồng bộ Cloud theo từng tài khoản, bấm vào mở xem tiếp đúng tập đang dở).
+- **Khắc Phục Thanh Phát Nhạc `Ice YTM` & Trình Phát HLS Từ Lịch Sử:** Các nút Play/Pause/Tua và thanh thời gian của `Ice YTM` chạy mượt trên cả Electron PC và Web; sửa triệt để lỗi video HLS kẹt ở `0:00` khi mở nhanh từ Lịch sử.
+- **Hoàn Thiện Tương Phản Giao Diện Sáng (`Solar` & `Aqua`):** Khắc phục dứt điểm lỗi chữ đen trên huy hiệu nền tối, chữ trắng trên nền trắng ở hộp nhập PIN và chữ xanh nhạt trên thanh điều hướng.
+
+---
+
+## 📌 Điểm Nổi Bật Từ `v1.2.17`
+
+- **Kho Phim, Nhạc & Video Đa Nguồn (`Ice ADM`, `Ice KKP1`, `Ice NC`, `Ice YTM`, `Ice YTB`)** với danh sách phát riêng từng nguồn đồng bộ Cloud, đăng nhập `Ice YTB` 1 chạm bằng mã TV (QR + Sao chép mã + Mở trình duyệt trên Mobile), và nút thu nhỏ thanh phát nhạc thành Mini-Pill đồng bộ 9 giao diện Celestial.
