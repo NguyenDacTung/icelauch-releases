@@ -1,8 +1,8 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.20`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.20` (Mã phiên bản build: `versionCode 36`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.21`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.21` (Mã phiên bản build: `versionCode 37`)
 - 📺 **Android TV Edition:** `v1.0.0` (Bản chuyên biệt điều khiển 100% bằng Remote)
 
 **Hệ điều hành hỗ trợ:** 
@@ -20,8 +20,8 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.20.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.20.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.21.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.21.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
@@ -30,7 +30,17 @@ Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương 
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.20 (Truyền Hình TV `Ice Live` + EPG, Bóng Đá `Ice Score` + Banner Trận Tiêu Biểu, Nguồn Nhạc `Ice NCT` & Thanh Tác Vụ Trái Toàn Diện)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.21 (Khắc Phục Phát Phim Android WebView Cũ, Avatar Cloud + Khung Căn Chỉnh, Bảo Mật Nguồn Ngoài, Header Mobile Solar/Lunar & YouTube Shorts Vuốt Tay)
+
+- **Khắc Phục Triệt Để Phát Phim `Ice KKP1` & `Ice NC` Trên Máy Android Cũ (Samsung A21s) & Gia Cố Bảo Mật:** Bổ sung bộ nạp HLS native (`CapacitorHttpHlsLoader`) vượt qua lỗi WebView cũ cùng chuỗi tự động chuyển đổi dự phòng 4 tầng có kiểm chứng thực tế; khóa chặt `sandbox` trên trình phát nhúng dự phòng và chặn popup quảng cáo ngoài ý muốn mà không làm ảnh hưởng tốc độ phát.
+- **Khắc Phục Tìm Kiếm `Ice NCT` Đa Nền Tảng:** Sửa lỗi tìm kiếm bài hát báo trống trên Android và giải nén luồng dữ liệu đầy đủ trên PC Electron.
+- **Avatar Tài Khoản Toàn Cục + Khung Căn Chỉnh & Đồng Bộ Cloud (PC & Mobile):** Mở khóa chọn ảnh trực tiếp từ thư viện điện thoại/máy tính, thêm khung kéo thả căn vị trí + thu phóng (`1.0x–2.5x`), tự động cắt nén và tải lên Cloud để hiển thị chuẩn xác đúng ảnh, đúng tỷ lệ, đúng tài khoản tại mọi vị trí trên cả PC và Mobile.
+- **Nâng Cấp Header Mobile, Tự Quay Ngang Toàn Màn Hình & YouTube Shorts Mượt Mà:** Bổ sung nút gạt nhanh **Solar / Lunar** ngay cạnh **Icon Tài Khoản** (góc phải Header Mobile, bấm 1 chạm mở cài đặt hồ sơ); tự động xoay ngang khi bật toàn màn hình video và xoay dọc khi thu nhỏ trên điện thoại; tối ưu **YouTube Shorts** tải trước 5 video kế tiếp, nguồn Shorts động vô hạn và hỗ trợ vuốt tay lên/xuống mượt mà trên di động.
+- **Tối Ưu Dung Lượng Đóng Gói CI/CD:** Cấu hình tự động dọn artifact trung gian sau 1 ngày (`retention-days: 1`) giúp kho Actions luôn thông thoáng (các bản cài đặt trên GitHub Releases vẫn lưu vĩnh viễn).
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.20 (Truyền Hình TV `Ice Live` + EPG, Bóng Đá `Ice Score` + Banner Trận Tiêu Biểu, Nguồn Nhạc `Ice NCT` & Thanh Tác Vụ Trái Toàn Diện)
 
 - **Trang Truyền Hình TV (`Ice Live`) Kèm Lịch Phát Sóng EPG:** Xem trực tiếp các kênh Việt Nam (ghim nổi bật cụm kênh **VTV1–VTV10** trên hàng đầu), thẻ kênh & logo lớn rõ nét, hiển thị chương trình đang phát + lịch chiếu cả ngày theo thời gian thực, tự động cuộn mượt lên trình phát khi chọn kênh và thanh trạng thái *"Đang xem"* tiện lợi.
 - **Trang Bóng Đá (`Ice Score`) Với Banner Trận Tiêu Biểu:** Theo dõi lịch thi đấu, tỷ số trực tiếp (Live Score), diễn biến bàn thắng/thẻ phạt và **Video Highlight Tiếng Việt** 1 chạm; bổ sung **Banner Trận Tiêu Biểu** kéo ngang toàn màn đầu trang, thẻ trận đấu cỡ lớn và cân đối 2 cột khi xem *"Tất cả giải đấu"*.
