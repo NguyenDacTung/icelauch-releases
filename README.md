@@ -1,8 +1,8 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.22`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.22` (Mã phiên bản build: `versionCode 38`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.23`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.23` (Mã phiên bản build: `versionCode 39`)
 - 📺 **Android TV Edition:** `v1.0.0` (Bản chuyên biệt điều khiển 100% bằng Remote)
 
 **Hệ điều hành hỗ trợ:** 
@@ -20,8 +20,8 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.22.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.22.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.23.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.23.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
@@ -30,7 +30,16 @@ Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương 
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.22 (Trình Phát Native ExoPlayer Cho Android Cũ, Thanh Tác Vụ Trái Khuyết Lõm SVG + Animation Mượt, Nguồn TV `Ice VTV`, Bóng Đá `Ice Goal` & Tối Ưu YouTube Shorts)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.23 (Chế Độ Phát Nhạc Nền Siêu Nhẹ PC & Android, Kho Sách Nói & Podcast 5 Nguồn, Truyện Tranh & Truyện Chữ 4 Nguồn, Đồng Hồ Hẹn Giờ Ngủ Xoay Đa Vòng & Đồng Bộ Trình Phát Toàn Màn Hình)
+
+- **Chế Độ Phát Nhạc Nền Siêu Nhẹ (PC & Android):** Trên Windows Desktop hỗ trợ thu gọn toàn bộ ứng dụng thành **Viên thuốc nổi Desktop** hoặc **Ẩn hoàn toàn vào Khay Hệ Thống** (giải phóng RAM/GPU khi chơi game hoặc làm việc, gọi lại nhanh bằng phím tắt tùy chỉnh mặc định `Ctrl + Alt + I`); trên Android tích hợp Foreground Service điều khiển trực tiếp từ màn hình khóa và thanh thông báo ngay cả khi tắt màn hình.
+- **Kho Sách Nói (`Ice Book`, `Ice Story`, `Ice Read`) & Podcast (`Ice Cast`, `Ice Pod`) Chuyên Biệt:** Tự động khôi phục đầy đủ các định dạng âm thanh (`.webm`, `.opus`, `.m4a`, `.mp3`...), hỗ trợ lưu cả bộ hoặc từng tập vào Danh sách phát Cloud, lưu tiến độ nghe dở FIFO 10 bộ kèm nút gỡ thủ công, tạo nhiều **Điểm lưu (Bookmark)** đồng bộ Cloud, tua nhanh `-30s / -5s / +5s / +30s`, chỉnh tốc độ `0.25x–3x` (khóa cứng `1x` tuyệt đối khi chuyển sang nghe Nhạc) và **Đồng hồ hẹn giờ ngủ xoay tròn đa vòng** tối đa 180 phút với 3 hành động (`Dừng phát`, `Tắt màn`, `Thoát app`) tự nhớ cấu hình lần gần nhất.
+- **Kho Truyện Tranh (`Ice Manga`, `Ice Toon`) & Truyện Chữ (`Ice Novel`, `Ice Text`) Kèm Tủ Truyện Cloud:** Tích hợp trình đọc truyện tranh mượt mà qua luồng trung chuyển bảo vệ hình ảnh và trình đọc truyện chữ tùy chỉnh cỡ chữ (`A- / A+`) + 3 nền đọc (Tối / Giấy vàng / Sáng), đồng bộ **Tủ Truyện** và tiến độ đọc dở lên Cloud; gom gọn nhóm danh mục **Ít nổi bật** (`Truyền Hình TV`, `Bóng Đá`, `Sách Nói & Podcast`, `Truyện Tranh & Truyện Chữ`) vào nút `V` trên thanh tác vụ trái.
+- **Mở Rộng Thanh Phát PC, Sửa Hướng Cần Đĩa Than & Đồng Bộ 100% Trình Phát Toàn Màn Hình:** Thanh phát PC tự mở rộng (`max-w-5xl`) gọn 2 tầng trong cùng thẻ kính khi nghe Sách nói/Podcast và giữ gọn 1 hàng khi nghe Nhạc; sửa chuẩn vật lý cần đĩa than (hạ kim xuống rãnh đĩa khi phát, nhấc ra khi dừng) và đồng bộ đầy đủ cụm nút điều khiển lên trình phát toàn màn hình PC & Mobile.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.22 (Trình Phát Native ExoPlayer Cho Android Cũ, Thanh Tác Vụ Trái Khuyết Lõm SVG + Animation Mượt, Nguồn TV `Ice VTV`, Bóng Đá `Ice Goal` & Tối Ưu YouTube Shorts)
 
 - **Trình Phát Native Media3 `ExoPlayer` Cho Máy Android Cũ (Samsung A21s) & Khôi Phục Tốc Độ Máy Mới (A7/A13):** Khôi phục luồng phát HLS tốc độ cao mặc định (Tầng 1) cho các dòng máy mới; tự động chuyển sang trình phát Native Media3 `ExoPlayer` tích hợp sâu (Tầng 2) kèm bộ giải mã dự phòng cho các máy Android WebView cũ, đồng bộ đầy đủ tiến độ xem & tập đang xem dở vào Lịch sử, kèm nút chuyển chế độ Native gọn nhẹ lưu riêng theo từng thiết bị.
 - **Khắc Phục Xoay Ngang Toàn Màn Hình `Ice YTB` & Cửa Sổ Trượt Bộ Nhớ YouTube Shorts (`+5 / -5`):** Tự động xoay ngang mượt mà khi bấm toàn màn hình trên `Ice YTB` Mobile; nâng cấp Shorts tải trước 5 video kế tiếp, chủ động giải phóng bộ nhớ video đã lướt qua và đề xuất kệ Shorts động theo lịch sử xem của tài khoản.
