@@ -1,8 +1,8 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.21`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.21` (Mã phiên bản build: `versionCode 37`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.22`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.22` (Mã phiên bản build: `versionCode 38`)
 - 📺 **Android TV Edition:** `v1.0.0` (Bản chuyên biệt điều khiển 100% bằng Remote)
 
 **Hệ điều hành hỗ trợ:** 
@@ -20,8 +20,8 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.21.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.21.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.22.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.22.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
@@ -30,7 +30,17 @@ Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương 
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.21 (Khắc Phục Phát Phim Android WebView Cũ, Avatar Cloud + Khung Căn Chỉnh, Bảo Mật Nguồn Ngoài, Header Mobile Solar/Lunar & YouTube Shorts Vuốt Tay)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.22 (Trình Phát Native ExoPlayer Cho Android Cũ, Thanh Tác Vụ Trái Khuyết Lõm SVG + Animation Mượt, Nguồn TV `Ice VTV`, Bóng Đá `Ice Goal` & Tối Ưu YouTube Shorts)
+
+- **Trình Phát Native Media3 `ExoPlayer` Cho Máy Android Cũ (Samsung A21s) & Khôi Phục Tốc Độ Máy Mới (A7/A13):** Khôi phục luồng phát HLS tốc độ cao mặc định (Tầng 1) cho các dòng máy mới; tự động chuyển sang trình phát Native Media3 `ExoPlayer` tích hợp sâu (Tầng 2) kèm bộ giải mã dự phòng cho các máy Android WebView cũ, đồng bộ đầy đủ tiến độ xem & tập đang xem dở vào Lịch sử, kèm nút chuyển chế độ Native gọn nhẹ lưu riêng theo từng thiết bị.
+- **Khắc Phục Xoay Ngang Toàn Màn Hình `Ice YTB` & Cửa Sổ Trượt Bộ Nhớ YouTube Shorts (`+5 / -5`):** Tự động xoay ngang mượt mà khi bấm toàn màn hình trên `Ice YTB` Mobile; nâng cấp Shorts tải trước 5 video kế tiếp, chủ động giải phóng bộ nhớ video đã lướt qua và đề xuất kệ Shorts động theo lịch sử xem của tài khoản.
+- **Thanh Tác Vụ Trái PC Khuyết Lõm SVG S-Curve, Viền Trái Từng Phần & Animation Chuyển Mục Mượt:** Thiết kế hốc khuyết lõm đường cong SVG khớp màu cả 9 giao diện Celestial Themes kèm nút tròn nổi trượt mượt theo trục Y lúc thu gọn; khi mở rộng, nút cũ thu nhanh về viền trái tách riêng từng phần và nút mới lan mượt từ viền trái ra.
+- **Tối Ưu Giao Diện Di Động:** Nâng cấp animation đóng/mở 2 pha mượt mà cho Hamburger Menu trên điện thoại, đồng thời cho phép bấm lại vào nút trên thanh công cụ dưới cùng để quay thẳng về đầu trang gốc ngay cả khi đang ở màn hình xem chi tiết.
+- **Bổ Sung Nguồn TV `Ice VTV` & Cứu/Mở Rộng Nguồn Bóng Đá (`Ice Score` + `Ice Goal`):** Thêm nguồn truyền hình `Ice VTV` (đầy đủ cụm kênh VTV1–VTV9 HD ghim đầu danh sách) cùng ghi chú minh bạch trình phát M3U công khai; khắc phục triệt để lỗi tải dữ liệu của `Ice Score` với cơ chế failover tự động và bổ sung nguồn bóng đá độc lập `Ice Goal`.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.21 (Khắc Phục Phát Phim Android WebView Cũ, Avatar Cloud + Khung Căn Chỉnh, Bảo Mật Nguồn Ngoài, Header Mobile Solar/Lunar & YouTube Shorts Vuốt Tay)
 
 - **Khắc Phục Triệt Để Phát Phim `Ice KKP1` & `Ice NC` Trên Máy Android Cũ (Samsung A21s) & Gia Cố Bảo Mật:** Bổ sung bộ nạp HLS native (`CapacitorHttpHlsLoader`) vượt qua lỗi WebView cũ cùng chuỗi tự động chuyển đổi dự phòng 4 tầng có kiểm chứng thực tế; khóa chặt `sandbox` trên trình phát nhúng dự phòng và chặn popup quảng cáo ngoài ý muốn mà không làm ảnh hưởng tốc độ phát.
 - **Khắc Phục Tìm Kiếm `Ice NCT` Đa Nền Tảng:** Sửa lỗi tìm kiếm bài hát báo trống trên Android và giải nén luồng dữ liệu đầy đủ trên PC Electron.
