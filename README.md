@@ -1,8 +1,8 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.23`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.23` (Mã phiên bản build: `versionCode 39`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.24`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.24` (Mã phiên bản build: `versionCode 40`)
 - 📺 **Android TV Edition:** `v1.0.0` (Bản chuyên biệt điều khiển 100% bằng Remote)
 
 **Hệ điều hành hỗ trợ:** 
@@ -20,8 +20,8 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.23.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.23.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.24.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.24.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
@@ -30,7 +30,16 @@ Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương 
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.23 (Chế Độ Phát Nhạc Nền Siêu Nhẹ PC & Android, Kho Sách Nói & Podcast 5 Nguồn, Truyện Tranh & Truyện Chữ 4 Nguồn, Đồng Hồ Hẹn Giờ Ngủ Xoay Đa Vòng & Đồng Bộ Trình Phát Toàn Màn Hình)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.24 (Khắc Phục `Ice Manga`/`Ice Toon` PC & Android, Đọc Truyện Rộng & Combobox Chọn Chương, Viên Thuốc Desktop Trong Suốt Siêu Nhẹ & Tối Ưu `Ice Cast`)
+
+- **Khắc Phục Triệt Để `Ice Manga` & `Ice Toon` Trên Cả PC Electron Lẫn Android + Lọc 100% Truyện Có Chương Tiếng Việt:** Sửa lỗi ghi đè `User-Agent` trên proxy PC và chuẩn hóa mã hóa truy vấn trên Android; bật lọc chỉ hiển thị các bộ truyện đang còn chương tiếng Việt khả dụng và sắp theo mới cập nhật.
+- **Chế Độ Đọc Truyện Rộng Trên Mobile & Combobox Chọn Nhanh Chương (PC + Mobile):** Bổ sung nút checkbox siêu nhỏ ngay cạnh bộ chọn nguồn trên Header Mobile (chỉ hiện khi đang đọc chương, mặc định bỏ tích) để ẩn đồng thời thanh công cụ chương và thanh điều hướng dưới cùng; bấm trực tiếp vào số & tên chương để xổ nhanh danh sách toàn bộ chương và chuyển tức thì không cần quay về Mục lục.
+- **Viên Thuốc Desktop Trong Suốt 100% & Giảm Sâu CPU/GPU/RAM Khi Phát Nền PC:** Thay thế cửa sổ thu nhỏ bằng cửa sổ viên thuốc nổi trong suốt chuyên biệt (loại bỏ hoàn toàn khung chữ nhật đen), đồng thời tự động tắt hiệu ứng hạt 60fps, ẩn cửa sổ chính và giải phóng cache bộ nhớ khi vào chế độ phát nền.
+- **Hoàn Thiện `Ice Cast`, Thanh Tác Vụ Trái & Ghi Chú Trang Game:** Sửa ghi nhận tiến độ *"Đang nghe dở"* cho `Ice Cast`/`Ice Read` và đánh số tập Podcast tuần tự sạch sẽ (`Tập 1..N`); đưa thanh chọn cặp mục Mobile xuống dưới phần Danh mục / Ít nổi bật, làm mượt animation đóng/mở thanh trái PC (hết khựng và hết nháy khung vuông), và thêm ghi chú miễn trừ trách nhiệm trang Game.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.23 (Chế Độ Phát Nhạc Nền Siêu Nhẹ PC & Android, Kho Sách Nói & Podcast 5 Nguồn, Truyện Tranh & Truyện Chữ 4 Nguồn, Đồng Hồ Hẹn Giờ Ngủ Xoay Đa Vòng & Đồng Bộ Trình Phát Toàn Màn Hình)
 
 - **Chế Độ Phát Nhạc Nền Siêu Nhẹ (PC & Android):** Trên Windows Desktop hỗ trợ thu gọn toàn bộ ứng dụng thành **Viên thuốc nổi Desktop** hoặc **Ẩn hoàn toàn vào Khay Hệ Thống** (giải phóng RAM/GPU khi chơi game hoặc làm việc, gọi lại nhanh bằng phím tắt tùy chỉnh mặc định `Ctrl + Alt + I`); trên Android tích hợp Foreground Service điều khiển trực tiếp từ màn hình khóa và thanh thông báo ngay cả khi tắt màn hình.
 - **Kho Sách Nói (`Ice Book`, `Ice Story`, `Ice Read`) & Podcast (`Ice Cast`, `Ice Pod`) Chuyên Biệt:** Tự động khôi phục đầy đủ các định dạng âm thanh (`.webm`, `.opus`, `.m4a`, `.mp3`...), hỗ trợ lưu cả bộ hoặc từng tập vào Danh sách phát Cloud, lưu tiến độ nghe dở FIFO 10 bộ kèm nút gỡ thủ công, tạo nhiều **Điểm lưu (Bookmark)** đồng bộ Cloud, tua nhanh `-30s / -5s / +5s / +30s`, chỉnh tốc độ `0.25x–3x` (khóa cứng `1x` tuyệt đối khi chuyển sang nghe Nhạc) và **Đồng hồ hẹn giờ ngủ xoay tròn đa vòng** tối đa 180 phút với 3 hành động (`Dừng phát`, `Tắt màn`, `Thoát app`) tự nhớ cấu hình lần gần nhất.
