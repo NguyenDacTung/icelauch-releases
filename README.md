@@ -1,8 +1,8 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.24`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.24` (Mã phiên bản build: `versionCode 40`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.25`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.25` (Mã phiên bản build: `versionCode 41`)
 - 📺 **Android TV Edition:** `v1.0.0` (Bản chuyên biệt điều khiển 100% bằng Remote)
 
 **Hệ điều hành hỗ trợ:** 
@@ -20,8 +20,8 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.24.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.24.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.25.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.25.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
@@ -30,7 +30,17 @@ Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương 
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.24 (Khắc Phục `Ice Manga`/`Ice Toon` PC & Android, Đọc Truyện Rộng & Combobox Chọn Chương, Viên Thuốc Desktop Trong Suốt Siêu Nhẹ & Tối Ưu `Ice Cast`)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.25 (Hệ Thống 4 Cấp Bậc Tài Khoản Đồng Bộ Cloud, Cài Đặt PC 2 Cột, Quản Lý Kệ Trang Chủ Game, PC Định Vị Game & Kho Mật Khẩu 7z, Lọc QC HLS + Tự Bỏ Qua Intro/Outro & Kho Ngoại Tuyến)
+
+- **Hệ Thống 4 Cấp Bậc Tài Khoản (`Standard` / `Plus` / `Pro` / `Ultra`) & Bảo Toàn Dữ Liệu 100%:** Hiển thị thẻ hạng và vòng viền chuyển màu tĩnh quanh Avatar trên mọi màn hình PC & Mobile, kèm **Trang Cài Đặt "Tài Khoản & Cấp Bậc"** có bảng so sánh 4 cấp bậc nổi bật cột hạng hiện tại (bố cục tab 1 cột riêng cho điện thoại). Mọi tài khoản (kể cả `Standard` mới tạo) luôn ghi đầy đủ dữ liệu nền (lịch sử, tiến độ, playlist, avatar ngoài, token `Ice YTB`), cấp bậc chỉ ẩn/làm mờ ở tầng giao diện kèm điều hướng 1 chạm nên khi hạ/nâng hạng tuyệt đối không mất dữ liệu. Tài khoản `Standard` được tiếp cận Phim (`Ice NC` & `Ice ADM`) và Nhạc (`Ice YTM` & `Ice ADM`).
+- **Thiết Kế Lại Cài Đặt PC 2 Cột (Kiểu Discord / Windows 11) & Quản Lý Kệ Trang Chủ Game (Cloud Sync):** Sắp xếp lại toàn bộ Cài đặt PC thành 2 cột với menu phân 3 nhóm bên trái và các phần đánh số rõ tên bên phải; tạm khóa đổi hình nền app để tối ưu hiệu năng (giữ nguyên cấu hình cũ). Admin có thể bật/tắt (ẩn/hiện) và sắp xếp thứ tự cả kệ hệ thống lẫn từng kệ thể loại ngang trên Trang Chủ Game, đồng bộ 2 chiều qua Cloud tới mọi thiết bị PC & Mobile.
+- **PC Định Vị Game Có Sẵn, Giới Hạn Game Theo Hạng & Kho Mật Khẩu Giải Nén 7-Zip:** Thêm nút **Định vị game** trên Trang Chủ & Chi tiết Game cho phép trỏ tới thư mục game đã cài hoặc file nén `.zip/.rar/.7z` (tự động nhận diện và giải nén cài đặt); bổ sung **Kho mật khẩu giải nén mặc định** cho Admin chọn nhanh dạng dropdown và tự động thử tuần tự khi giải nén, kèm tùy chọn giới hạn hạng tài khoản tối thiểu cho từng game.
+- **Khắc Phục Ảnh `Ice Manga` / `Ice Toon` Trên Android & Tinh Gọn Admin Di Động:** Tải ảnh truyện qua luồng native có bộ nhớ đệm trên Android khắc phục triệt để lỗi không hiện ảnh; chế độ Admin trên điện thoại được thiết kế gọn dọc gồm đúng 2 chức năng thiết yếu (**Duyệt thiết bị mới** và **Quản lý Người dùng & Cấp bậc**).
+- **Lọc Quảng Cáo HLS An Toàn, Tự Bỏ Qua Intro/Outro & Kho Ngoại Tuyến Cục Bộ:** Tích hợp bộ lọc phân đoạn quảng cáo HLS nhẹ tài nguyên kèm nút gạt tự bỏ qua Intro/Outro cho phim `Ice KKP1` & `Ice NC` (`Ultra`); bổ sung **Kho Ngoại Tuyến (Offline Downloads Hub)** cục bộ (hỗ trợ chọn thư mục lưu trên PC, tải hàng loạt nhiều tập/chương cho `Ultra`, tô xanh lá nhẹ mục đã tải và giữ nguyên đầy đủ Điểm lưu / Hẹn giờ / Tiến độ).
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.24 (Khắc Phục `Ice Manga`/`Ice Toon` PC & Android, Đọc Truyện Rộng & Combobox Chọn Chương, Viên Thuốc Desktop Trong Suốt Siêu Nhẹ & Tối Ưu `Ice Cast`)
 
 - **Khắc Phục Triệt Để `Ice Manga` & `Ice Toon` Trên Cả PC Electron Lẫn Android + Lọc 100% Truyện Có Chương Tiếng Việt:** Sửa lỗi ghi đè `User-Agent` trên proxy PC và chuẩn hóa mã hóa truy vấn trên Android; bật lọc chỉ hiển thị các bộ truyện đang còn chương tiếng Việt khả dụng và sắp theo mới cập nhật.
 - **Chế Độ Đọc Truyện Rộng Trên Mobile & Combobox Chọn Nhanh Chương (PC + Mobile):** Bổ sung nút checkbox siêu nhỏ ngay cạnh bộ chọn nguồn trên Header Mobile (chỉ hiện khi đang đọc chương, mặc định bỏ tích) để ẩn đồng thời thanh công cụ chương và thanh điều hướng dưới cùng; bấm trực tiếp vào số & tên chương để xổ nhanh danh sách toàn bộ chương và chuyển tức thì không cần quay về Mục lục.
