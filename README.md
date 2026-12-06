@@ -1,8 +1,8 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.25`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.25` (Mã phiên bản build: `versionCode 41`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.26`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.26` (Mã phiên bản build: `versionCode 42`)
 - 📺 **Android TV Edition:** `v1.0.0` (Bản chuyên biệt điều khiển 100% bằng Remote)
 
 **Hệ điều hành hỗ trợ:** 
@@ -20,8 +20,8 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.25.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.25.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.26.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.26.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
@@ -30,7 +30,14 @@ Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương 
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.25 (Hệ Thống 4 Cấp Bậc Tài Khoản Đồng Bộ Cloud, Cài Đặt PC 2 Cột, Quản Lý Kệ Trang Chủ Game, PC Định Vị Game & Kho Mật Khẩu 7z, Lọc QC HLS + Tự Bỏ Qua Intro/Outro & Kho Ngoại Tuyến)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.26 (Bản Vá Khởi Động Windows PC & Hoàn Thiện Hệ Thống v1.2.25)
+
+- **Vá Khẩn Cấp Lỗi Khởi Động Windows PC (`v1.2.25` → `v1.2.26`):** Loại bỏ đăng ký trùng lặp kênh IPC nội bộ (`system:browse-folder`) trong tiến trình chính Electron giúp cửa sổ ứng dụng Windows PC mở tức thì, đồng thời bổ sung bài kiểm thử chống trùng kênh IPC tự động cho mọi bản phát hành về sau.
+- **Bao Gồm Toàn Bộ Nâng Cấp Của `v1.2.25`:** Hệ thống 4 cấp bậc tài khoản (`Standard`/`Plus`/`Pro`/`Ultra`) đồng bộ Cloud bảo toàn 100% dữ liệu, Cài đặt PC 2 cột kiểu Discord/Windows 11, Admin quản lý kệ Trang Chủ Game (Cloud sync), PC Định vị game & Kho mật khẩu 7-Zip tự thử, sửa ảnh `Ice Manga`/`Ice Toon` trên Android, lọc quảng cáo HLS an toàn + tự bỏ qua Intro/Outro và Kho Ngoại Tuyến cục bộ.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.25 (Hệ Thống 4 Cấp Bậc Tài Khoản Đồng Bộ Cloud, Cài Đặt PC 2 Cột, Quản Lý Kệ Trang Chủ Game, PC Định Vị Game & Kho Mật Khẩu 7z, Lọc QC HLS + Tự Bỏ Qua Intro/Outro & Kho Ngoại Tuyến)
 
 - **Hệ Thống 4 Cấp Bậc Tài Khoản (`Standard` / `Plus` / `Pro` / `Ultra`) & Bảo Toàn Dữ Liệu 100%:** Hiển thị thẻ hạng và vòng viền chuyển màu tĩnh quanh Avatar trên mọi màn hình PC & Mobile, kèm **Trang Cài Đặt "Tài Khoản & Cấp Bậc"** có bảng so sánh 4 cấp bậc nổi bật cột hạng hiện tại (bố cục tab 1 cột riêng cho điện thoại). Mọi tài khoản (kể cả `Standard` mới tạo) luôn ghi đầy đủ dữ liệu nền (lịch sử, tiến độ, playlist, avatar ngoài, token `Ice YTB`), cấp bậc chỉ ẩn/làm mờ ở tầng giao diện kèm điều hướng 1 chạm nên khi hạ/nâng hạng tuyệt đối không mất dữ liệu. Tài khoản `Standard` được tiếp cận Phim (`Ice NC` & `Ice ADM`) và Nhạc (`Ice YTM` & `Ice ADM`).
 - **Thiết Kế Lại Cài Đặt PC 2 Cột (Kiểu Discord / Windows 11) & Quản Lý Kệ Trang Chủ Game (Cloud Sync):** Sắp xếp lại toàn bộ Cài đặt PC thành 2 cột với menu phân 3 nhóm bên trái và các phần đánh số rõ tên bên phải; tạm khóa đổi hình nền app để tối ưu hiệu năng (giữ nguyên cấu hình cũ). Admin có thể bật/tắt (ẩn/hiện) và sắp xếp thứ tự cả kệ hệ thống lẫn từng kệ thể loại ngang trên Trang Chủ Game, đồng bộ 2 chiều qua Cloud tới mọi thiết bị PC & Mobile.
