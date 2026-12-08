@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.28`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.28` (Mã phiên bản build: `versionCode 44`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.28` (Mã phiên bản build: `versionCode 44` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.29`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.29` (Mã phiên bản build: `versionCode 45`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.29` (Mã phiên bản build: `versionCode 45` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,25 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.28.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.28.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.29.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.29.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.28`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.29`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.28 (Vá Lỗi Khởi Động Android TV, Cô Lập Admin Mode Trên Điện Thoại, Sửa Bố Cục Modal Mobile & Đồng Nhất Phiên Bản `v1.2.28`)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.29 (Sửa Vỡ Giao Diện WebView TV Cũ, TV Overscan 5% & Mã 6 Số, Hộp Kết Nối TV Trên Điện Thoại & Phím Tắt PC)
+
+- **Khắc Phục Triệt Để Lỗi Vỡ Giao Diện Trên Android TV / Máy Chiếu Đời Cũ (Beecube, TX3 Mini Plus):** Tự động làm phẳng CSS `@layer` cho WebView Chromium cũ giúp hiển thị sắc nét 100% toàn bộ giao diện hiện đại trên mọi dòng TV Box & Máy chiếu, đồng thời nâng vùng đệm chống cắt mép HDMI (Overscan) mặc định lên `5%` (tùy chỉnh `0% / 2% / 4% / 5% / 6% / 8%`).
+- **Khắc Phục Lỗi `HTTP 400` Khi Tạo Mã 6 Số Đăng Nhập Nhanh TV:** Chuẩn hóa dữ liệu phiên kết nối nhanh TV khớp 100% với Cloud và tự làm mới danh sách tài khoản khi đăng nhập trực tiếp trên TV.
+- **Sửa Hộp `Kết Nối Nhanh Android TV` Trên Điện Thoại & Tràn Dropdown Phím Tắt Trên PC:** Khắc phục lỗi hộp nhập mã 6 số TV bị ép hẹp trong Cài đặt Mobile và căn vừa khung chọn tổ hợp phím tắt phát nền trên Cài đặt PC.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.28 (Vá Lỗi Khởi Động Android TV, Cô Lập Admin Mode Trên Điện Thoại, Sửa Bố Cục Modal Mobile & Đồng Nhất Phiên Bản)
 
 - **Sửa Triệt Để Lỗi Văng App Android TV Ngay Khi Mở (`com.icelauch.tv`):** Khắc phục lỗi vòng đời khởi tạo `BridgeWebChromeClient` trong `onResume()` trên Android TV / Máy chiếu (Beecube, TX3 Mini Plus), giúp ứng dụng TV mở ổn định tức thì và hỗ trợ toàn màn hình mượt mà.
 - **Cô Lập Hoàn Toàn Giao Diện Mobile Khi Bật Admin Mode:** Ngăn chặn triệt để lỗi bật Chế độ Admin trên điện thoại bị nhảy sang giao diện Cài đặt 2 cột & Navbar của PC; thanh giả lập thiết bị chỉ hiển thị trên bản Windows PC.
