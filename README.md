@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.27`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.27` (Mã phiên bản build: `versionCode 43`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.0.0` (Mã phiên bản build: `versionCode 1` — Bản chuyên biệt điều khiển 100% bằng Remote & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.28`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.28` (Mã phiên bản build: `versionCode 44`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.28` (Mã phiên bản build: `versionCode 44` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,26 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.27.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.27.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.28.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.28.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.0.0`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.28`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.27 (Ra Mắt Icelauch TV Độc Lập v1.0.0, Đăng Nhập TV Bằng Mã 6 Số/QR & Hoàn Thiện PC/Mobile)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.28 (Vá Lỗi Khởi Động Android TV, Cô Lập Admin Mode Trên Điện Thoại, Sửa Bố Cục Modal Mobile & Đồng Nhất Phiên Bản `v1.2.28`)
+
+- **Sửa Triệt Để Lỗi Văng App Android TV Ngay Khi Mở (`com.icelauch.tv`):** Khắc phục lỗi vòng đời khởi tạo `BridgeWebChromeClient` trong `onResume()` trên Android TV / Máy chiếu (Beecube, TX3 Mini Plus), giúp ứng dụng TV mở ổn định tức thì và hỗ trợ toàn màn hình mượt mà.
+- **Cô Lập Hoàn Toàn Giao Diện Mobile Khi Bật Admin Mode:** Ngăn chặn triệt để lỗi bật Chế độ Admin trên điện thoại bị nhảy sang giao diện Cài đặt 2 cột & Navbar của PC; thanh giả lập thiết bị chỉ hiển thị trên bản Windows PC.
+- **Tối Ưu Toàn Diện Các Hộp Thoại Trên Điện Thoại (Không Gãy Chữ Nút & Tương Phản Chuẩn Solar/Lunar):** Thiết kế lại hàng nút đáp ứng gọn gàng cho `Chỉnh Sửa Hồ Sơ`, `Tạo/Sửa Danh Sách Phát`, `Quản Lý Người Dùng`, `Kết Nối Nhanh Android TV` và `Nút Liên Kết Ngoài` — loại bỏ hoàn toàn chữ nút xuống dòng và chữ trắng mờ trên nền sáng.
+- **Đồng Nhất Số Phiên Bản `v1.2.28` (`versionCode 44`) Cho Cả 3 Nền Tảng (PC, Điện Thoại & Android TV):** Dễ theo dõi phiên bản mới nhất trên mọi thiết bị trong khi vẫn duy trì bản TV hoàn toàn độc lập (`com.icelauch.tv`) và kênh tự động cập nhật riêng (`latest-tv.json`).
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.27 (Ra Mắt Icelauch TV Độc Lập, Đăng Nhập TV Bằng Mã 6 Số/QR & Hoàn Thiện PC/Mobile)
 
 - **Ra Mắt Ứng Dụng `Icelauch TV` Độc Lập (`v1.0.0` — `com.icelauch.tv`):** Xây dựng hoàn toàn riêng biệt cho TV Box & Máy chiếu Android (tối ưu mượt trên máy RAM 1–2GB), giữ đúng bảng màu PC (`Luna` / `Solar`), bố cục Fixed Header/Footer kèm nút `↑ Đầu trang`, Overlay Left Rail cao 100%, thanh lọc `.tv-page-toolbar` rõ nét trên đủ 6 mục (`Phim & Video`, `Ice YTB`, `Truyền Hình TV`, `Âm Nhạc`, `Bóng Đá`, `Sách Nói & Podcast`), bàn phím ảo QWERTY và **Native Media3 ExoPlayer** hỗ trợ tua/đổi kênh/chọn tập bằng D-pad.
 - **Trình Phát Nhạc TV Đầy Đủ & Sửa Lỗi YouTube 153:** Bổ sung đầy đủ nút **Ngẫu nhiên (Shuffle)**, **Phát lặp 3 chế độ (Không lặp / Lặp danh sách / Lặp 1 bài)**, **Tắt/Bật tiếng**, tự động nạp danh sách phát (`Ice NCT` / `Ice YTM`) và khắc phục triệt để lỗi YouTube 153 trên trình phát dự phòng TV.
