@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.30`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.30` (Mã phiên bản build: `versionCode 46`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.30` (Mã phiên bản build: `versionCode 46` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.31`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.31` (Mã phiên bản build: `versionCode 47`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.31` (Mã phiên bản build: `versionCode 47` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,35 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.30.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.30.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.31.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.31.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.30`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.31`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.30 (PC Đồng Bộ Thư Viện/Exe/Setup Lần Đầu/Kho Mật Khẩu Cloud, TV CSS Chuẩn Chrome 74 & Back/CC YouTube, Lồng Tiếng Việt `Ice YTB`, Hoàn Thiện `IceDrop` & `IceCast` Đa Chiều)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.31 (PC Bảo Toàn Thư Viện Sau Cập Nhật & Chuyển Thư Mục Game An Toàn, Lồng Tiếng Việt `Ice YTB` Toàn Nền Tảng, Tiện Ích Mobile 2 Cột + `IceDrop` Copy Nhanh + Sửa Treo `IceCast`, Android TV Trình Phát Native Chuẩn Smart TV + Auto-Update + Sửa `Ice KKP1`/`Ice NC`/`Ice NCT` & Giao Diện Gọn Sắc Nét)
+
+- **Lồng Tiếng Tiếng Việt Tự Động Trên `Ice YTB` (PC • Điện Thoại • Android TV):** Nâng cấp bộ phân giải đa ngôn ngữ theo khu vực Việt Nam (`gl: VN`, `hl: vi`), tự động ưu tiên phát bản lồng tiếng Tiếng Việt khi video có hỗ trợ và chuyển ảnh bìa sang chuẩn 16:9 loại bỏ hoàn toàn 2 vạch đen trên/dưới.
+- **PC — Chống Mất Thư Viện/Đường Dẫn Sau Cập Nhật & Nút "Chuyển Thư Mục" Game An Toàn:**
+  - Lưu bền vững dữ liệu cục bộ vào vùng người dùng an toàn (tự di chuyển dữ liệu cũ), bổ sung sổ cái dự phòng trạng thái cài đặt & tự phục hồi đường dẫn game sau mọi lần cập nhật hoặc đồng bộ Cloud.
+  - Thêm nút nhỏ gọn **Chuyển thư mục** cạnh nút Mở thư mục giúp di chuyển thư mục game đã cài sang ổ đĩa hoặc đường dẫn ngắn hơn tức thì (kiểm tra dung lượng trống, hiển thị tiến trình, xác minh đủ file và cập nhật đường dẫn mới an toàn trước khi dọn thư mục cũ).
+- **Điện Thoại — Trang Tiện Ích 2 Cột Có Header, `IceDrop` Copy Nhanh & Sửa Kẹt `IceCast`:**
+  - Bổ sung Header đầy đủ và sắp xếp các tiện ích theo lưới **2 cột** gọn mắt trên điện thoại.
+  - Thêm nút **Sao chép nhanh** ngay trên ô nhập nội dung và từng mã 4 số đã gửi trong `IceDrop`.
+  - Khắc phục lỗi `IceCast` bị kẹt lâu ở trạng thái "Đang kết nối" khi nhận luồng chiếu màn hình WebRTC P2P giữa PC và Điện thoại.
+- **Android TV (`com.icelauch.tv` v1.2.31) — Trình Phát Native Có Timeline/CC/Cài Đặt, Sửa `Ice KKP1`/`Ice NC`/`Ice NCT`, Auto-Update & Tinh Gọn Bố Cục:**
+  - Kích hoạt đầy đủ thanh điều khiển gốc trên trình phát Phim & `Ice YTB` (có Timeline tua, Play/Pause, Tua ±10s, nút bật/tắt **CC** mặc định tắt, Cài đặt) thao tác mượt như ứng dụng Smart TV chuẩn bằng Remote D-pad.
+  - Khắc phục lỗi không tải được danh sách phim `Ice KKP1`/`Ice NC` trên TV Android 9 và lỗi không phát được nhạc `Ice NCT` qua cầu phát âm thanh nội bộ.
+  - Tự động kiểm tra và hiện hộp thoại cập nhật TV ngay khi mở ứng dụng (`latest-tv.json`).
+  - Bo tròn khung tiêu điểm D-pad khớp góc nút, tinh gọn kích thước Header/nút/thẻ (hiện 6 cột phim & 4 cột video cùng lúc), khóa chuẩn khung Banner `Ice ADM`, đưa Footer (kèm `↑ Đầu trang`) xuống đáy trang cuộn, cố định hàng nút trình phát nhạc không nhảy dòng và chống tràn chữ trên trang Đăng nhập TV.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.30 (PC Đồng Bộ Thư Viện/Exe/Setup Lần Đầu/Kho Mật Khẩu Cloud, TV CSS Chuẩn Chrome 74 & Back/CC YouTube, Lồng Tiếng Việt `Ice YTB`, Hoàn Thiện `IceDrop` & `IceCast` Đa Chiều)
 
 - **PC — Đồng Bộ Thư Viện Khi Tải Game, Bảo Toàn `.exe` Thủ Công, Kho Mật Khẩu Cloud & Setup Lần Đầu:**
   - Game bấm **Tải về** hoặc **Định vị game** tự động đồng bộ ngay vào Thư viện Cloud (hiển thị tức thì trên Điện thoại).
