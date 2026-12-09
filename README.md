@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.29`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.29` (Mã phiên bản build: `versionCode 45`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.29` (Mã phiên bản build: `versionCode 45` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.30`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.30` (Mã phiên bản build: `versionCode 46`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.30` (Mã phiên bản build: `versionCode 46` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,35 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.29.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.29.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.30.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.30.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.29`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.30`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.29 (Sửa Vỡ Giao Diện WebView TV Cũ, TV Overscan 5% & Mã 6 Số, Hộp Kết Nối TV Trên Điện Thoại & Phím Tắt PC)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.30 (PC Đồng Bộ Thư Viện/Exe/Setup Lần Đầu/Kho Mật Khẩu Cloud, TV CSS Chuẩn Chrome 74 & Back/CC YouTube, Lồng Tiếng Việt `Ice YTB`, Hoàn Thiện `IceDrop` & `IceCast` Đa Chiều)
+
+- **PC — Đồng Bộ Thư Viện Khi Tải Game, Bảo Toàn `.exe` Thủ Công, Kho Mật Khẩu Cloud & Setup Lần Đầu:**
+  - Game bấm **Tải về** hoặc **Định vị game** tự động đồng bộ ngay vào Thư viện Cloud (hiển thị tức thì trên Điện thoại).
+  - Bảo toàn vĩnh viễn đường dẫn `.exe` thêm thủ công sau khi khởi động lại hoặc đồng bộ Cloud.
+  - Đồng bộ toàn Cloud **Kho mật khẩu giải nén dùng chung** (kèm nút lưu nhanh ngay trong form game & popup hỏi mật khẩu, tự động thử mọi mật khẩu đã lưu khi giải nén).
+  - Bổ sung cơ chế **File chạy lần đầu (`Setup.exe` / Launcher)** — lần bấm Chơi đầu tiên tự chạy Setup, hoàn tất tự chuyển sang chạy thẳng file game chính từ lần thứ 2 trở đi.
+- **Android TV — Biên Dịch CSS Chuẩn Chrome 74 & Sửa Back / Phụ Đề YouTube:**
+  - Hạ cấp toàn diện CSS (`0 @layer`, `0 :where/:is`, `0 color-mix`, chuyển thuộc tính logic sang vật lý & polyfill Flexbox `gap`) giúp giao diện trên máy chiếu Beecube & TV Box TX3 Mini Plus sắc nét, bo tròn và thoáng đúng chuẩn như bản thiết kế gốc.
+  - Sửa phím **Back** trên Remote thoát trình phát YouTube tức thì, tắt phụ đề tự động mặc định và giữ nguyên toàn bộ nút điều khiển gốc (`CC`, Cài đặt) của trình phát.
+- **YouTube (`Ice YTB`) Tự Động Phát Lồng Tiếng Tiếng Việt:** Tự động ưu tiên luồng lồng tiếng Tiếng Việt cho các video đa ngôn ngữ kèm bộ chuyển đổi ngôn ngữ âm thanh ngay trong Cài đặt trình phát.
+- **Hoàn Thiện Tiện Ích `IceDrop` & `IceCast` Đa Chiều (PC↔PC, PC↔Điện Thoại, Điện Thoại↔Điện Thoại) + Thiết Kế Lại Giao Diện Mobile:**
+  - **IceDrop:** Truyền file nhị phân trực tiếp P2P (WebRTC DataChannel) và văn bản/link hai chiều giữa mọi cặp thiết bị qua mã 6 số/QR, cộng thêm kênh Gửi nhanh Đám mây mã 4 số ổn định.
+  - **IceCast:** Chiếu màn hình PC / cửa sổ Game, Camera hoặc file Video trực tiếp độ trễ thấp (WebRTC P2P) giữa PC và Điện thoại qua mã 6 số/QR, tự động ngắt an toàn khi thoát.
+  - Tạm ẩn Cloud Gaming & Trạm Tay Cầm; thiết kế lại Trung tâm Tiện ích gọn 1 cột dễ chạm cho điện thoại.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.29 (Sửa Vỡ Giao Diện WebView TV Cũ, TV Overscan 5% & Mã 6 Số, Hộp Kết Nối TV Trên Điện Thoại & Phím Tắt PC)
 
 - **Khắc Phục Triệt Để Lỗi Vỡ Giao Diện Trên Android TV / Máy Chiếu Đời Cũ (Beecube, TX3 Mini Plus):** Tự động làm phẳng CSS `@layer` cho WebView Chromium cũ giúp hiển thị sắc nét 100% toàn bộ giao diện hiện đại trên mọi dòng TV Box & Máy chiếu, đồng thời nâng vùng đệm chống cắt mép HDMI (Overscan) mặc định lên `5%` (tùy chỉnh `0% / 2% / 4% / 5% / 6% / 8%`).
 - **Khắc Phục Lỗi `HTTP 400` Khi Tạo Mã 6 Số Đăng Nhập Nhanh TV:** Chuẩn hóa dữ liệu phiên kết nối nhanh TV khớp 100% với Cloud và tự làm mới danh sách tài khoản khi đăng nhập trực tiếp trên TV.
