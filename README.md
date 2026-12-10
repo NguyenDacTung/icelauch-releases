@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.32`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.32` (Mã phiên bản build: `versionCode 48`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.32` (Mã phiên bản build: `versionCode 48` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.33`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.33` (Mã phiên bản build: `versionCode 49`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.33` (Mã phiên bản build: `versionCode 49` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,38 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.32.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.32.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.33.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.33.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.32`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.33`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.32 (Hệ Sinh Thái Tiện Ích Toàn Diện `IceVoice` / `IceDeck` / `IceCamMic` / `IceKaraoke`, Trình Phát Mini Video Liền Mạch `Pro+`, Kho Tải Về Ngoại Tuyến + Đồng Bộ Tiến Độ 2 Chiều, `Ice YTB` Embed-First, Siết Bảo Mật 5 Lớp & Tối Ưu Hiệu Năng/Animation)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.33 (`IceKaraoke` LAN Siêu Trễ Thấp `< 60ms`, Sửa Sâu Trình Phát Android TV / Điện Thoại / PC Offline, Trang Tải Về Tập Trung & Nâng Cấp Toàn Diện `IceVoice` / `IceCamMic` / `IceDeck`)
+
+- **Android TV (`com.icelauch.tv` v1.2.33):**
+  - Bổ sung cầu mạng Native OkHttp3 TLS 1.2+ khắc phục triệt để lỗi không tải được danh sách phim `Ice KKP1` & `Ice NC` trên TV Box / Máy chiếu Android 9.
+  - Đặt trình phát Nhúng (Embed) làm mặc định ổn định cho `Ice YTB` (kèm nút đổi sang ExoPlayer tùy chọn và tự rơi về Embed nếu lỗi).
+  - Sửa lỗi `Ice NCT` Top 1 phát nhầm âm thanh bài khác (khóa đúng mã bài đang chọn) và đồng bộ chính xác số tập Sách nói từ PC/Điện thoại lên TV.
+- **Điện Thoại Android (Sửa Crash, Phát Nhạc/Sách Nói & Chống Nhồi Nhét Giao Diện):**
+  - Khắc phục triệt để lỗi văng ứng dụng khi bấm "Có" chiếu màn hình điện thoại (`IceCast`) trên Android 14+.
+  - Khôi phục phát nhạc `Ice ADM` & `Ice NCT` ổn định trên Android, sửa triệt để lỗi Sách nói tự reset về `0:00`, và thiết kế riêng giao diện trình phát nhạc toàn màn hình `Ice YTM` cho điện thoại.
+  - Tinh gọn thanh công cụ trình phát `Ice YTB`, `Ice KKP1`, `Ice Live` / `Ice VTV` thành 2 hàng sạch sẽ không tràn màn hình hay cắt chữ; đưa 3 nút trạng thái Bạn bè về đúng 1 dòng gọn đẹp.
+- **Hệ Thống Tải Về Thống Nhất (Trang Riêng Mobile & Khay Header PC) + Sửa Phát Phim Offline:**
+  - Gom toàn bộ tiến độ tải, hàng chờ và danh sách đã tải trên Điện thoại về **1 trang `Quản lý Tải về` chuyên biệt** (mở nhanh từ icon trên Header hoặc thanh công cụ trái).
+  - Tích hợp tiến độ tải Giải trí Offline ngay vào **Khay Tải Xuống trên Header PC** cùng Game PC; tự động dọn sạch mục đã hủy/tải xong, sửa lỗi chọn tải nhiều tập và hỗ trợ phát mượt phim HLS đã tải về trên PC.
+- **Nâng Cấp 4 Tiện Ích (`IceKaraoke` • `IceVoice` • `IceCamMic` • `IceDeck`):**
+  - **`IceKaraoke` Siêu Trễ Thấp (`< 60ms`):** Bổ sung truyền âm thanh Raw PCM trực tiếp qua Wi-Fi LAN kết hợp xuất âm thanh trực tiếp cắt giảm độ trễ bộ đệm, cho trải nghiệm hát mượt như loa kẹo kéo thực thụ (tự động dự phòng WebRTC).
+  - **`IceVoice`:** Mở rộng toàn chiều rộng sân khấu trên PC, sửa hiển thị Share Màn Hình PC trên Điện thoại, thêm nút **Phóng to & Toàn màn hình** trên cả PC và Điện thoại, kèm thông báo bật/tắt chống hú rõ ràng khi dùng cùng tài khoản.
+  - **`IceCamMic`:** Sửa chuyển đổi Camera Trước/Sau hoạt động mượt trên Android và tách biệt hoàn toàn chế độ `Chỉ Cam` (không thu mic).
+  - **`IceDeck`:** Sửa phím Tăng/Giảm/Tắt âm lượng & Media hoạt động chuẩn 100% trên Windows, nâng cấp toàn bộ nút sang **icon vector hiện đại** và thêm **Chế độ StreamDeck Toàn Màn Hình Xoay Ngang** 1 chạm trên Điện thoại.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.32 (Hệ Sinh Thái Tiện Ích Toàn Diện `IceVoice` / `IceDeck` / `IceCamMic` / `IceKaraoke`, Trình Phát Mini Video Liền Mạch `Pro+`, Kho Tải Về Ngoại Tuyến + Đồng Bộ Tiến Độ 2 Chiều, `Ice YTB` Embed-First, Siết Bảo Mật 5 Lớp & Tối Ưu Hiệu Năng/Animation)
 
 - **Trình Phát Mini Video Liền Mạch 1-Instance (`Pro+` — Thiết Kế Riêng PC & Điện Thoại):**
   - Bổ sung công tắc gạt **Trình phát Mini** ngay cạnh bộ chọn trình phát (`Ice YTB`, Phim `Ice KKP1`/`Ice NC`/`Ice ADM`, Truyền hình `Ice Live`/`Ice VTV`): khi chuyển tab trực tiếp trên Header hoặc bấm `Quay lại`, **chính trình phát đang phát** tự thu gọn về góc dưới bên phải mà không tải lại hay gián đoạn video, đồng thời mở danh sách bên dưới để lướt tìm tiếp chuẩn YouTube.
