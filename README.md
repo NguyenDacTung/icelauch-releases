@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.33`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.33` (Mã phiên bản build: `versionCode 49`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.33` (Mã phiên bản build: `versionCode 49` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.34`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.34` (Mã phiên bản build: `versionCode 50`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.34` (Mã phiên bản build: `versionCode 50` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,39 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.33.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.33.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.34.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.34.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.33`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.34`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast` & `IceKaraoke` Native UDP 15–35ms)**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.33 (`IceKaraoke` LAN Siêu Trễ Thấp `< 60ms`, Sửa Sâu Trình Phát Android TV / Điện Thoại / PC Offline, Trang Tải Về Tập Trung & Nâng Cấp Toàn Diện `IceVoice` / `IceCamMic` / `IceDeck`)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.34 (Giao Diện Xúc Giác Đa Nền Tảng, Thanh Đường Dẫn PC Kiểu Steam + Nút Hông Chuột, `IceVoice` Toàn Khung 100%, Tiện Ích Phòng Khách Android TV `IceCast`/`IceKaraoke` Native UDP 15–35ms, Quét QR Camera & Khắc Phục Sâu Phần Cứng PC/Mobile/TV)
+
+- **Thanh Đường Dẫn PC Kiểu Steam + 2 Nút Hông Chuột (`Mouse4`/`Mouse5`) & `IceVoice` Toàn Khung 100%:**
+  - Bổ sung thanh điều hướng mảnh (`~32px`) dưới Header PC gồm nút **Trang trước (`<`) / Trang sau (`>`)** và **Đường dẫn thu gọn (`…`)** bấm nhảy thẳng tới từng cấp (Tab chính → Danh mục/Nguồn → Chi tiết Game/Phim/Tiện ích/Cài đặt).
+  - Hỗ trợ đồng thời **2 nút hông chuột (`Mouse4`/`Mouse5`)** và tổ hợp **`Alt + ←` / `Alt + →`** (tự khóa khi đang xem video Fullscreen hoặc nhập chữ, tuyệt đối không xung đột phím `←`/`→` đơn tua giây video).
+  - Mở rộng **`IceVoice`** trên PC lên **100% toàn màn hình** với bố cục 2 cột kiểu Discord (Sân khấu lớn 75%–100% + Cột Chat & Mời bạn bè cố định bên phải).
+- **5 Nâng Cấp Giao Diện Xúc Giác Chuẩn 9 Celestial Themes (Thiết Kế Riêng PC & Điện Thoại):**
+  - **Bảng So Sánh Quyền Lợi:** Chia 4 nhóm chủ đề rõ ràng, công tắc gạt mượt **"Chỉ hiện điểm khác biệt"**, tô sáng cột khi di chuột và **hiển thị trọn vẹn toàn bộ bảng** trong trang Cài đặt không bị cắt khung cuộn.
+  - **Bàn Phím Mã PIN Xúc Giác:** Chấm động 6–10 chữ số, nút **Xáo trộn (Shuffle)** chống nhìn trộm, hỗ trợ bàn phím số vật lý PC, hiệu ứng rung khi nhập sai và gộp chấm thành tích xanh khi mở khóa.
+  - **Thanh Phân Trang Viên Thuốc Trượt:** Thay thế nút phân trang cũ cho danh mục Phim (`Ice KKP1`, `Ice NC`) và thay nút "Xem thêm" ở **Kho Game Trang Chủ** (PC 24 game/trang, Mobile 10 game/trang).
+  - **Ô Nhập Mã Kết Nối 6 Số Tách Rời + Quét Mã QR Camera:** Tích hợp đồng bộ trên cả 6 màn hình ghép nối (`IceKaraoke`, `IceCamMic`, `IceDeck`, `IceCast`, `IceDrop`, `Kết nối nhanh TV`), hỗ trợ dán 6 số liền lúc và quét QR trực tiếp bằng Camera điện thoại.
+  - **Vũ Trụ Quỹ Đạo Tiện Ích Tương Tác:** Vòng quỹ đạo 6 tiện ích có cung phát sáng khi di chuột/chạm (PC dạng Hero 2 cột, Mobile bản gọn ở tab `Tất cả`, tự tạm dừng khi cuộn khuất và đứng yên ở chế độ `Aer` Lite).
+- **Mục `Tiện Ích` Mới Trên Android TV (`com.icelauch.tv` v1.2.34) & Tự Động Cập Nhật TV:**
+  - Thêm mục **`Tiện Ích`** trên thanh điều hướng trái Android TV với **`IceCast`** (hiển thị Mã 6 số + QR lớn để PC/Điện thoại chiếu thẳng màn hình/video lên TV toàn màn hình) và **`IceKaraoke`** (sân khấu MV YouTube phòng khách, nhận âm thanh Micro LAN siêu trễ thấp **15–35ms** qua Native Android `AudioTrack` cổng UDP `18998` kèm Echo/Gain điều khiển bằng Remote).
+  - Khắc phục triệt để lỗi kiểm tra cập nhật TV qua cầu mạng Native OkHttp3 vượt chặn CORS GitHub Releases.
+- **Nâng Cấp Phần Cứng & Độ Ổn Định PC • Điện Thoại • Tiện Ích:**
+  - **PC Game & Thư Viện:** Tự thử lại khi file `.exe` bận (`EBUSY`) kèm phương án mở dự phòng Windows Shell, bảo vệ tuyệt đối trạng thái cài đặt & thư viện game khi Admin sửa thông tin, kèm ghi chú hướng dẫn mở thư mục chạy thủ công khi cần.
+  - **Điện Thoại Android:** Sửa triệt để lỗi tiến độ Sách nói nhảy về `0:00` khi mở tập, xây dựng bộ tải tệp Native Android streaming trực tiếp ra bộ nhớ (hỗ trợ cả luồng HLS và vượt chặn nguồn).
+  - **Tiện Ích Độ Trễ Thấp (`IceKaraoke` • `IceDeck` • `IceCamMic`):** Bổ sung cầu Native Android LAN UDP (`15–35ms`) + Bluetooth SPP cho Micro, bộ Mixer Karaoke chuyên nghiệp (EQ 5 băng tần, Chống hú 4 mức 3-Notch, Noise Gate, lưu Preset đồng bộ Cloud), sửa 100% phím điều khiển Windows của `IceDeck`, và bổ sung đổi tỷ lệ khung hình `16:9` / `4:3` / `9:16` / `1:1` + xoay khung cho `IceCamMic`.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.33 (`IceKaraoke` LAN Siêu Trễ Thấp `< 60ms`, Sửa Sâu Trình Phát Android TV / Điện Thoại / PC Offline, Trang Tải Về Tập Trung & Nâng Cấp Toàn Diện `IceVoice` / `IceCamMic` / `IceDeck`)
 
 - **Android TV (`com.icelauch.tv` v1.2.33):**
   - Bổ sung cầu mạng Native OkHttp3 TLS 1.2+ khắc phục triệt để lỗi không tải được danh sách phim `Ice KKP1` & `Ice NC` trên TV Box / Máy chiếu Android 9.
