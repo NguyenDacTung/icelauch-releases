@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.34`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.34` (Mã phiên bản build: `versionCode 50`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.34` (Mã phiên bản build: `versionCode 50` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.35`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.35` (Mã phiên bản build: `versionCode 51`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.35` (Mã phiên bản build: `versionCode 51` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,45 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.34.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.34.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.35.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.35.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.34`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast` & `IceKaraoke` Native UDP 15–35ms)**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.35`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.34 (Giao Diện Xúc Giác Đa Nền Tảng, Thanh Đường Dẫn PC Kiểu Steam + Nút Hông Chuột, `IceVoice` Toàn Khung 100%, Tiện Ích Phòng Khách Android TV `IceCast`/`IceKaraoke` Native UDP 15–35ms, Quét QR Camera & Khắc Phục Sâu Phần Cứng PC/Mobile/TV)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.35 (Hệ Sinh Thái 15 Tiện Ích Toàn Diện, `IceDeck v2` Chuẩn PhoneBox `1–2ms`, Phân Tầng 5 Tiện Ích Chạy Ngầm + Khay Header, Đăng Nhập/Liên Kết Google & Khôi Phục Mật Khẩu Mọi Email, Nâng Cấp Giao Diện Xúc Giác Chuẩn 9 Celestial Themes)
+
+- **Hoàn Thiện Hệ Sinh Thái 15 Tiện Ích Đa Nền Tảng (3 Đợt Nâng Cấp Lớn):**
+  - **`IceWatch` (Xem Phim Chung + Call Tiếng):** Đồng bộ thời gian thực, kho phim 90% qua Portal `z-[9999]`, phản hồi Play/Seek `0ms`, nút lưu lịch sử cá nhân thủ công, kiểm soát mic chủ phòng.
+  - **`IceFocus` (Pomodoro & Mục Tiêu Hôm Nay):** Checklist mục tiêu kèm hiệu ứng chúc mừng 100%, 12 kênh âm thanh tập trung Web Audio, chế độ **Zen Fullscreen** (`ESC` thoát).
+  - **`IceAmbient` (Đồng Hồ & Không Gian Bàn Làm Việc — PC/Mobile/TV):** 8 mẫu đồng hồ, 8 bảng màu, phóng to `60%–300%`, nền động Canvas, tự ẩn nút & con trỏ chuột sau 10 giây.
+  - **`IceDrop` Khám Phá LAN 1 Chạm (UDP `18997`):** Tự phát hiện thiết bị cùng Wi-Fi (PC, Điện thoại & Android TV Receiver), cô lập radar theo tài khoản & bạn bè.
+  - **`IceTouch` (Chuột & Bàn Phím Tiếng Việt Không Dây):** Persistent Win32 Worker `1–2ms`, đa điểm 2 ngón cuộn/chuột phải, khóa điều khiển an toàn trên cả LAN WS & WebRTC.
+  - **`IceClip` (Clipboard Đám Mây Đa Thiết Bị):** Đồng bộ 2 chiều, tự dọn theo hạn `24h / 7 ngày / 30 ngày`, xóa sạch Cloud 1 chạm.
+  - **`IceStats` (Giám Sát Phần Cứng PC & Màn Hình Phụ ĐT):** Biểu đồ CPU/RAM, ổ đĩa, tốc độ mạng, top tiến trình chiếu trực tiếp sang điện thoại.
+  - **`IceTools` (6 Bộ Công Cụ 100% Offline):** Nén/Đổi ảnh hàng loạt, Ghép/Tách PDF & Ảnh→PDF thực (`pdf-lib`), QR Studio (Wi-Fi/vCard/Link/Quét Camera), Tạo mật khẩu mật mã học, Bảng màu + Hút màu màn hình (`EyeDropper`), Đổi đơn vị & Định dạng JSON.
+  - **`IceFiles` (Truy Cập Tệp PC Từ Xa An Toàn):** Bảo mật Whitelist thư mục, mặc định Chỉ xem & Tải (`Read-Only`), chốt chặn `403` khi dừng chia sẻ, phát xem trước video/nhạc `HTTP Range 206` siêu nhanh qua LAN + dự phòng WebRTC.
+  - **`IceSnap` (Chụp Chú Thích Mosaic Blur & Quay Màn Hình Bền Vững):** Chụp màn hình PC/Android với công cụ Mũi tên, Khung, Làm mờ Mosaic che mật khẩu, Crop; quay màn hình PC/Android MP4 bền vững với **Hình tròn giọt lỏng bung 4 nút** (Tạm dừng, Dừng & Lưu, Ẩn hẳn Stealth, Mở lại IceSnap — bật `setContentProtection(true)` chống lọt clip trên Windows).
+  - **`IceCast` & `IceKaraoke` Nâng Cấp:** `IceCast` hỗ trợ âm thanh hệ thống PC + bật/tắt chạm điều khiển chuột PC trực tiếp lúc đang chiếu; `IceKaraoke` thêm đổi tông thời gian thực `-6..+6` bán cung và mở Beat MP3/MP4 cục bộ.
+- **Làm Lại Hoàn Toàn `IceDeck v2` Theo Kiến Trúc PhoneBox:**
+  - Chuyển toàn bộ phím media, tổ hợp đa phím, gõ tiếng Việt, **Thanh trượt Âm lượng / Độ sáng Windows** và **Tắt tiến trình treo** (có danh sách bảo vệ tiến trình hệ thống) sang **Persistent Win32 Worker (`1–2ms`)** kèm gói xác nhận **`deck_ack`** rung & báo xanh/đỏ tức thì về điện thoại.
+  - Hỗ trợ lưới linh hoạt `1×1 / 2×1 / 2×2`, vuốt ngang đa trang, khám phá PC LAN 1 chạm UDP `18997`, chế độ xoay ngang toàn màn hình và **Quy tắc tự chuyển trang theo ứng dụng đang mở trên PC (Rules)**.
+- **Kiến Trúc 2 Tầng Tiện Ích Chạy Ngầm & Đồng Bộ Cloud 2 Chiều Chuẩn:**
+  - Phân rõ **5 tiện ích hỗ trợ chạy ngầm** (`IceSnap`, `IceClip`, `IceFocus`, `IceFiles`, `IceStats`) hiển thị gọn trên **Khay Tiện Ích Chạy Ngầm ở Header** (mở nhanh / dừng 1 chạm / tự dừng sạch khi đổi tài khoản) và **10 tiện ích tiền cảnh** tự dừng 100% khi rời trang.
+  - Đồng bộ Cloud 2 chiều theo mốc `updatedAt` và cô lập tuyệt đối theo `profileId` cho toàn bộ tiện ích mới.
+- **Đăng Nhập / Đăng Ký / Liên Kết Google & Khôi Phục Mật Khẩu Qua Mọi Email:**
+  - Hỗ trợ đăng nhập/đăng ký 1 chạm bằng **Google** trên PC (loopback cục bộ), Android APK (Deep Link) và Web; tài khoản hiện có có thể liên kết/gỡ liên kết Google trong Hồ sơ mà giữ nguyên 100% dữ liệu.
+  - Hỗ trợ **Khôi phục mật khẩu bằng mã OTP 6 số (băm `SHA-256`, hạn 10 phút, tối đa 5 lần thử)** gửi tới **bất kỳ địa chỉ email nào** người dùng tự khai báo, đi kèm hướng dẫn cấu hình 3 bước trong Cài đặt Admin.
+- **5 Thành Phần Giao Diện Xúc Giác Chuẩn 9 Celestial Themes:**
+  - Nâng cấp form Đăng nhập + nút Google trượt nền (`slide-fill`), nút Mở/Chuyển thư mục Game xúc giác, nút **Tải Game** mũi tên mở rộng mượt, **Bánh xe xoay 3D** chọn nhanh chế độ `LUNAR / SOLAR / AER` trong Cài đặt, hiệu ứng loading **Hamster chạy vòng quay** (tự chuyển gọn ở `Aer` Lite), và **Nút tròn tác vụ nhanh giọt lỏng** (mặc định TẮT, bật/tắt cục bộ trong Cài đặt Giao diện, tự né cả thanh nhạc & Trình phát Mini Video).
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.34 (Giao Diện Xúc Giác Đa Nền Tảng, Thanh Đường Dẫn PC Kiểu Steam + Nút Hông Chuột, `IceVoice` Toàn Khung 100%, Tiện Ích Phòng Khách Android TV `IceCast`/`IceKaraoke` Native UDP 15–35ms, Quét QR Camera & Khắc Phục Sâu Phần Cứng PC/Mobile/TV)
 
 - **Thanh Đường Dẫn PC Kiểu Steam + 2 Nút Hông Chuột (`Mouse4`/`Mouse5`) & `IceVoice` Toàn Khung 100%:**
   - Bổ sung thanh điều hướng mảnh (`~32px`) dưới Header PC gồm nút **Trang trước (`<`) / Trang sau (`>`)** và **Đường dẫn thu gọn (`…`)** bấm nhảy thẳng tới từng cấp (Tab chính → Danh mục/Nguồn → Chi tiết Game/Phim/Tiện ích/Cài đặt).
