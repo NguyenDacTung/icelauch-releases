@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.35`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.35` (Mã phiên bản build: `versionCode 51`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.35` (Mã phiên bản build: `versionCode 51` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.36`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.36` (Mã phiên bản build: `versionCode 52`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.36` (Mã phiên bản build: `versionCode 52` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,36 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.35.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.35.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.36.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.36.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.35`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.36`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.35 (Hệ Sinh Thái 15 Tiện Ích Toàn Diện, `IceDeck v2` Chuẩn PhoneBox `1–2ms`, Phân Tầng 5 Tiện Ích Chạy Ngầm + Khay Header, Đăng Nhập/Liên Kết Google & Khôi Phục Mật Khẩu Mọi Email, Nâng Cấp Giao Diện Xúc Giác Chuẩn 9 Celestial Themes)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.36 (Hệ Sinh Thái `IceBoard` 20 Boardgame & Minigame 2D/2.5D + `IceBot AI` 5 Cấp Độ, Nguồn Phim `Ice Dub` Mới, Bộ 3 Tiện Ích Sáng Tạo `IceCut` / `IcePhoto` / `IceDM` & Sửa Sâu Đồng Bộ Cloud / HLS)
+
+- **Hệ Sinh Thái `IceBoard` — 20 Boardgame & Minigame Độc Quyền (PC & Mobile 360px):**
+  - Tích hợp ngay trong mục **Game** (chia nhóm rõ ràng kèm ảnh bìa đúng tỉ lệ thẻ game, nút gạt góc nhìn **2D / 2.5D** có quân cờ đứng thẳng + đổ bóng chân thực, chế độ chơi **1 mình với Bot AI**, **Pass & Play** trên 1 máy và **Chơi chung nhiều thiết bị** có kênh thoại tùy chọn).
+  - **Tái hiện sát nguyên tác bộ Boardgame *Lớp Học Mật Ngữ: Cuộc Đua Sao Chổi*:** Đủ bản đồ Hành Tinh Cầu Vồng (20 Shop Nông/Công nghiệp 32 thùng hàng, Trường Học/Tốt Nghiệp, Siêu Thị, 5 Trạm Xe Buýt, 4 Vô Trường, 4 Hồi Phục Kỹ Năng, Balo ±1, Nổ Shop, Stop, Đi 3 Ô), 24 thẻ Nhân Vật 12 Cung Hoàng Đạo, 48 thẻ Trang Bị Đỏ/Xanh tỉ lệ 5:7 minh họa chi tiết theo đúng ý nghĩa lá bài, hỗ trợ **chọn đích danh người nhận hiệu ứng**, **khay bài đã đánh trong vòng**, **đánh lá Xanh bất cứ lúc nào** (kể cả hỗ trợ đồng đội / hủy bài vừa ra) và **Bot AI chuyên biệt** tính đường đa bước + xe buýt.
+  - **Hệ thống `IceBot AI` 5 Cấp Độ & Giả Lập Chat Thông Minh:** Khung chấm điểm hành động (`GameContext` + `Utility Scorer`) kết hợp kho câu chat đa ngữ cảnh chống lặp, nâng cấp chuyên biệt cho **Ma Sói** (phản biện trực tiếp câu nói của người chơi theo thời gian thực).
+  - **Quản Trị Quyền Xem 2 Tầng & Chuẩn Mobile `360px`:** Admin tùy chỉnh quyền xem (ẩn/hiện) theo cấp bậc tài khoản cho cả mục `IceBoard` và từng trò chơi (đồng bộ Cloud); tối ưu toàn bộ 20 trò chơi + `IceBoardMatchShell` (Header 2 hàng + 3 Tab dưới bàn chơi) không tràn ngang trên điện thoại `360px`, hỗ trợ mở rộng toàn màn hình PC và lưu **Bảng Xếp Hạng** qua từng ván.
+- **Bộ 3 Tiện Ích Sáng Tạo & Tăng Tốc Mới (`IceCut` • `IcePhoto` • `IceDM`) & Nhớ Trang Giải Trí Cục Bộ:**
+  - **`IceCut` (Edit Video & Video Collage 1–10 Video):** Hỗ trợ thanh Timeline chỉnh sửa trực tiếp, cắt ghép, chèn nhiều lớp chữ kéo thả có nền màu & nhân bản, chia lưới 1–10 video kèm kéo viền tùy chỉnh bố cục, chọn tỉ lệ khung hình & chất lượng xuất MP4/WebM chuẩn đồng nhất preview.
+  - **`IcePhoto` (Chỉnh Sửa Ảnh Chuyên Nghiệp):** Chỉnh màu/bộ lọc, chèn chữ, kéo chọn vùng hiển thị theo tỉ lệ khung, khung cắt sát viền tự do & chọn chất lượng xuất, tối ưu cả PC toàn màn hình lẫn Mobile.
+  - **`IceDM` (Trình Tăng Tốc Tải Tệp Đa Luồng):** Hỗ trợ tải nhiều luồng song song, tạm dừng/tiếp tục, tự phát hiện liên kết tải nhanh.
+  - Tự động ghi nhớ trang Giải trí cuối cùng cục bộ trên từng máy (bao gồm cả nhóm ít nổi bật) và loại bỏ hiện tượng nháy màn hình khi lần đầu chuyển sang Tiện Ích / Cài Đặt.
+- **Nguồn Phim Mới `Ice Dub`, Nâng Cấp Trình Phát HLS & Sửa Sâu Đồng Bộ Cloud / Xác Thực Thiết Bị:**
+  - Bổ sung nguồn phim tích hợp **`Ice Dub`** (Phim Lồng Tiếng, Thuyết Minh, Anime & TV Shows) đầy đủ phân trang, tìm kiếm theo từ khóa/thể loại, trình phát HLS `.m3u8` + Embed dự phòng, lưu lịch sử & tiến độ đồng bộ Cloud theo tài khoản; tạm tắt mặc định **`Ice NC`** do máy chủ nhúng lỗi (Admin vẫn bật lại được).
+  - **Nâng cấp bộ máy phát HLS (`Ice Dub` & `Ice KKP1`):** Thay watchdog cố định 8s bằng **Watchdog gia hạn theo tiến độ tải thực tế** (`MANIFEST_PARSED` / `LEVEL_LOADED` / `FRAG_LOADED`), hủy ngay khi có khung hình/buffer (`canplay` / `FRAG_BUFFERED`) chống rơi sớm sang Embed khi mạng chậm hoặc chạy trên trình duyệt, kèm retry mạng có backoff.
+  - **Sửa triệt để lỗi Đồng bộ Cloud & Xác thực Thiết bị:** Chặn ghi đè danh mục Cloud khi khóa quyền Admin (khắc phục lỗi Banner & Game quay về bản cũ), nâng cấp lưu danh sách duyệt thiết bị sang cơ chế **trộn không phá hủy (non-destructive merge)** bảo toàn 100% thiết bị đã duyệt, và sửa lưu lịch sử xem phim `Ice KKP1` chuẩn xác theo từng tài khoản.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.35 (Hệ Sinh Thái 15 Tiện Ích Toàn Diện, `IceDeck v2` Chuẩn PhoneBox `1–2ms`, Phân Tầng 5 Tiện Ích Chạy Ngầm + Khay Header, Đăng Nhập/Liên Kết Google & Khôi Phục Mật Khẩu Mọi Email, Nâng Cấp Giao Diện Xúc Giác Chuẩn 9 Celestial Themes)
 
 - **Hoàn Thiện Hệ Sinh Thái 15 Tiện Ích Đa Nền Tảng (3 Đợt Nâng Cấp Lớn):**
   - **`IceWatch` (Xem Phim Chung + Call Tiếng):** Đồng bộ thời gian thực, kho phim 90% qua Portal `z-[9999]`, phản hồi Play/Seek `0ms`, nút lưu lịch sử cá nhân thủ công, kiểm soát mic chủ phòng.
