@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.36`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.36` (Mã phiên bản build: `versionCode 52`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.36` (Mã phiên bản build: `versionCode 52` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.37`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.37` (Mã phiên bản build: `versionCode 53`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.37` (Mã phiên bản build: `versionCode 53` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,35 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.36.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.36.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.37.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.37.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.36`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.37`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.36 (Hệ Sinh Thái `IceBoard` 20 Boardgame & Minigame 2D/2.5D + `IceBot AI` 5 Cấp Độ, Nguồn Phim `Ice Dub` Mới, Bộ 3 Tiện Ích Sáng Tạo `IceCut` / `IcePhoto` / `IceDM` & Sửa Sâu Đồng Bộ Cloud / HLS)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.37 (Hệ Thống Mode Giao Diện Sự Kiện & Mode Noel Rực Rỡ PC/Mobile/TV, Tối Ưu Tải Trang & Cuộn Mượt, Kết Nối Nhanh 1 Chạm Cùng Tài Khoản, `IceDocs` / `IceIsland` / `IcePet`, Nâng Cấp `IceAmbient` / `IceFocus` / `IceDeck` / `IceDM` & Quản Trị Cloud Toàn Diện)
+
+- **Hệ Thống Mode Giao Diện Sự Kiện & Mode Giáng Sinh (`Noel` — PC, Mobile & Android TV):**
+  - **Không gian Giáng Sinh rực rỡ (Crimson Velvet, Pine & Gold):** Ảnh nền rừng thông tuyết đêm & ngôi nhà gỗ ánh đèn ấm tích hợp offline, thanh Header Đỏ Nhung kèm dây đèn nháy đuổi 4 màu bao quanh 4 cạnh, dải ruy băng quà tặng góc trên phải các thẻ Game/Phim/Nhạc, thanh phát nhạc gậy kẹo chạy động + mũ Ông Già Noel, đồi tuyết Footer và tuyết rơi nhẹ `30fps` (tự tối ưu riêng cho PC, Mobile & Android TV chuẩn Chrome 74).
+  - **Cơ chế quản trị sự kiện thông minh đồng bộ Cloud:** Miễn phí mọi bậc tài khoản khi sự kiện đang mở (hiện nút `🎄` bật/tắt nhanh trên Header); áp dụng tự động **đúng 1 lần duy nhất** khi Admin bật hoặc đến lịch hẹn (không ép lại khi người dùng đổi giao diện khác); tài khoản **Ultra** luôn bật được trong Hub Giao Diện kể cả khi sự kiện tắt.
+  - **Lịch Tháng Trực Quan cho Admin trong Cài đặt:** Hiển thị đồng thời tất cả các mode sự kiện trên lịch tháng/năm, bấm chọn trực tiếp khoảng ngày tự mở/tự đóng lưu Cloud.
+- **Tối Ưu Hiệu Năng Toàn App & Nâng Cấp 3 Tiện Ích Mới (`IceDocs`, `IceIsland`, `IcePet`):**
+  - Tách tải lười (`React.lazy`) cho toàn bộ 21 tiện ích & 20 minigame, ảo hóa thẻ (`content-visibility: auto`) + `React.memo` giúp chuyển trang & cuộn mượt hơn rõ rệt.
+  - **`IceDocs` (Xem, Chỉnh Sửa & Chuyển Đổi Word / Excel / PPT / PDF):** Xem & chỉnh sửa trực tiếp tài liệu văn phòng, chuyển đổi Word ↔ PDF ngay trên máy và hỗ trợ **"Mở bằng Icelauch"** trên Android.
+  - **`IceIsland` (Cụm Dynamic Island Cho PC):** Hiển thị nổi gọn gàng trên màn hình Windows với điều khiển Media, Thả File nhanh, Hoạt động, Ghi chú & Gương soi nhanh.
+  - **Kết Nối Nhanh 1 Chạm Cùng Tài Khoản (`InstantConnect`):** Bấm 1 chạm từ PC để tự động mở đúng tiện ích & kết nối thẳng tới điện thoại đang chạy Icelauch cùng tài khoản (hỗ trợ chọn đúng máy khi có nhiều điện thoại).
+- **Nâng Cấp Sâu Tiện Ích & Quản Trị Cloud:**
+  - **`IceAmbient` & `IceFocus`:** Nâng lên **24 âm thanh thiên nhiên thu thực** (tiếng tàu hỏa, đường phố, chim hót, suối chảy, dế đêm...) + fallback offline, **8 cảnh video nền thực lặp mượt**, thanh âm lượng tổng/tắt âm, ẩn đồng hồ/thời tiết, 5 kiểu đồng hồ tập trung, bảng Kanban & ma trận Eisenhower.
+  - **`IceDeck` & `IceDM` & `IceWatch`:** Tối ưu độ trễ phím Win32 (`MapVirtualKey`) + 8 theme giao diện nút; `IceDM` bổ sung Tải hàng loạt & Hẹn giờ tải; `IceWatch` cập nhật nguồn `Ice Dub` mới.
+  - **Quản trị hiển thị đồng bộ Cloud:** Admin chọn & sắp xếp kệ Tag thể loại trên Trang Game, quản lý **List Game Nổi Bật FIFO (tối đa 10 game)** kèm chỉnh tay, và thêm nút **Ẩn/Hiện 1 chạm + phân quyền cấp bậc tài khoản** cho từng Minigame & từng Tiện Ích.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.36 (Hệ Sinh Thái `IceBoard` 20 Boardgame & Minigame 2D/2.5D + `IceBot AI` 5 Cấp Độ, Nguồn Phim `Ice Dub` Mới, Bộ 3 Tiện Ích Sáng Tạo `IceCut` / `IcePhoto` / `IceDM` & Sửa Sâu Đồng Bộ Cloud / HLS)
 
 - **Hệ Sinh Thái `IceBoard` — 20 Boardgame & Minigame Độc Quyền (PC & Mobile 360px):**
   - Tích hợp ngay trong mục **Game** (chia nhóm rõ ràng kèm ảnh bìa đúng tỉ lệ thẻ game, nút gạt góc nhìn **2D / 2.5D** có quân cờ đứng thẳng + đổ bóng chân thực, chế độ chơi **1 mình với Bot AI**, **Pass & Play** trên 1 máy và **Chơi chung nhiều thiết bị** có kênh thoại tùy chọn).
