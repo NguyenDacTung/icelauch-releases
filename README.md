@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.37`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.37` (Mã phiên bản build: `versionCode 53`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.37` (Mã phiên bản build: `versionCode 53` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.38`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.38` (Mã phiên bản build: `versionCode 54`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.38` (Mã phiên bản build: `versionCode 54` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,35 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.37.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.37.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.38.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.38.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.37`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.38`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.37 (Hệ Thống Mode Giao Diện Sự Kiện & Mode Noel Rực Rỡ PC/Mobile/TV, Tối Ưu Tải Trang & Cuộn Mượt, Kết Nối Nhanh 1 Chạm Cùng Tài Khoản, `IceDocs` / `IceIsland` / `IcePet`, Nâng Cấp `IceAmbient` / `IceFocus` / `IceDeck` / `IceDM` & Quản Trị Cloud Toàn Diện)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.38 (Mode Giao Diện Năm Mới Đếm Ngược + Lịch Dương/Âm Hằng Năm, Tối Ưu Noel 60fps & Chuyển Trang Chủ Tức Thì, Đại Tu 16 Minigame Tràn Viền + Phòng Chờ 2 Cột + `Cờ Tỷ Phú` 3D Isometric & `Tiến Lên` 3D Felt, Sửa Triệt Để Tải Game Ổ D: & `IceDM` Google Drive)
+
+- **Mode Giao Diện Sự Kiện Năm Mới (`New Year` — PC, Mobile & Android TV) & Tối Ưu Noel `60fps`:**
+  - **Phối màu Hoàng Gia Sapphire + Vàng Kim 24K (60/40):** Ảnh nền đêm pháo hoa vàng kim, pháo hoa Canvas tối ưu GPU, viền rực rỡ trên Header/Footer/Thẻ và **Đồng hồ đếm ngược đến Giao Thừa ở chính giữa Header** (tự chuyển lời chúc **Happy New Year** trong 7 ngày đầu năm và tự động quay về đếm ngược cho năm kế tiếp từ `08/01`).
+  - **Tối ưu hiệu năng Mode Noel `60fps`:** Loại bỏ các hiệu ứng làm chậm khung hình trên PC, Mobile và TV; tắt hoàn toàn hiệu ứng lơ lửng toàn màn hình độc lập (chỉ gắn theo Mode Sự Kiện).
+  - **Lịch Sự Kiện Hằng Năm (Dương Lịch & Âm Lịch) & Quản Trị Gọn Gàng:** Admin chọn ngày/tháng tự mở-đóng lặp lại hằng năm (hỗ trợ cả **Lịch Âm** cho Tết Nguyên Đán / Trung Thu) ngay trong Cài đặt; tách biệt hoàn toàn Mode Sự Kiện khỏi 9 chế độ Celestial; nút Header tự ẩn khi sự kiện tắt.
+- **Đại Tu Hệ Sinh Thái Minigame (`IceBoard` — Phòng Chờ 2 Cột & 16 Game Tràn Viền Full-Bleed PC & Mobile):**
+  - **Phòng Chờ 2 Cột Mới Cho Toàn Bộ 20 Minigame:** Sân khấu nhân vật Chibi sống động + Bảng thiết lập phòng chơi gọn gàng, hỗ trợ chọn nền bàn 6 màu (lưu bền vững qua mọi game) và chế độ **Xoay ngang toàn màn hình** trên điện thoại.
+  - **Thiết kế lại toàn diện `Cờ Tỷ Phú` & `Tiến Lên Miền Nam`:**
+    - **`Cờ Tỷ Phú`:** Bàn cờ kim cương giả lập 3D Isometric tràn 85% màn hình với 2 bản đồ Việt Nam (*Miền Tây* & *Đông Nam Bộ*), ô **Xuất Phát** ở đáy, công trình góc 3D & nhà mới mua nổi 3D, bảng mua/nâng cấp 4 cấp (*Nhà Cấp 4 → Dinh Thự*), mua lại đất đối thủ, xúc xắc 3D 6 mặt tung thực tế, quân cờ nhảy từng ô, đồng hồ đếm ngược 30 phút và bố cục **tối ưu riêng cho điện thoại**.
+    - **`Tiến Lên Miền Nam` & 14 Minigame Bài / Cổ Điển / Dân Gian (`Uno`, `Tá Lả`, `Xì Dách`, `Mèo Nổ`, `Ma Sói`, `Codenames`, `Cờ Vua`, `Cờ Tướng`, `Caro`, `Cờ Vây 9×9`, `Othello`, `Cờ Cá Ngựa`, `Ô Ăn Quan`, `Cờ Gánh`):** Toàn bộ nâng cấp giao diện tràn viền Full-Bleed, bàn nỉ 6 màu, thanh công cụ nổi không chồng chéo nút và tối ưu vùng chạm trên Mobile.
+- **Tối Ưu Tốc Độ, Điều Hướng & Sửa Lỗi Cốt Lõi PC / Mobile:**
+  - **Chuyển Trang Chủ (Trang Game) tức thì & Cố định Kho Game ở cuối trang:** Loại bỏ hoàn toàn độ trễ 1–2s khi quay lại Trang Game và giữ vững thứ tự các kệ Tag + Kho Game.
+  - **Sửa triệt để lỗi Tải Game ổ đĩa ngoài (`D:`) & `IceDM` Google Drive:** Tính dung lượng trống chính xác theo đúng phân vùng thư mục tải/giải nén; khắc phục lỗi tải nhầm trang HTML `<1s` trên link Google Drive lớn và chống crash app khi tải hàng loạt.
+  - **Cải tiến Header, `IceIsland` & Cài đặt:** Thu gọn Header PC (đưa Bạn bè vào thẳng trang Cài đặt không mở popup hộp thoại, nút Admin & Tải xuống dạng icon gọn gàng), sửa lỗi bấm đúp vào nút trên Header bị thu phóng cửa sổ, sửa thanh đường dẫn trùng lặp & hỗ trợ nút hông chuột (`Mouse4`/`Mouse5`), giữ đúng nguồn phim đã chọn cục bộ khi khởi động lại, nâng cấp **`IceIsland`** (vạch siêu mảnh, đèn trạng thái Cam/Mic, chế độ chỉ hiện Island tiết kiệm tài nguyên) và cập nhật Bảng quyền lợi mới nhất.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.37 (Hệ Thống Mode Giao Diện Sự Kiện & Mode Noel Rực Rỡ PC/Mobile/TV, Tối Ưu Tải Trang & Cuộn Mượt, Kết Nối Nhanh 1 Chạm Cùng Tài Khoản, `IceDocs` / `IceIsland` / `IcePet`, Nâng Cấp `IceAmbient` / `IceFocus` / `IceDeck` / `IceDM` & Quản Trị Cloud Toàn Diện)
 
 - **Hệ Thống Mode Giao Diện Sự Kiện & Mode Giáng Sinh (`Noel` — PC, Mobile & Android TV):**
   - **Không gian Giáng Sinh rực rỡ (Crimson Velvet, Pine & Gold):** Ảnh nền rừng thông tuyết đêm & ngôi nhà gỗ ánh đèn ấm tích hợp offline, thanh Header Đỏ Nhung kèm dây đèn nháy đuổi 4 màu bao quanh 4 cạnh, dải ruy băng quà tặng góc trên phải các thẻ Game/Phim/Nhạc, thanh phát nhạc gậy kẹo chạy động + mũ Ông Già Noel, đồi tuyết Footer và tuyết rơi nhẹ `30fps` (tự tối ưu riêng cho PC, Mobile & Android TV chuẩn Chrome 74).
