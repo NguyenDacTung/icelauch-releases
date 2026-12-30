@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.38`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.38` (Mã phiên bản build: `versionCode 54`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.38` (Mã phiên bản build: `versionCode 54` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.39`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.39` (Mã phiên bản build: `versionCode 55`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.39` (Mã phiên bản build: `versionCode 55` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,34 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.38.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.38.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.39.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.39.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.38`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.39`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.38 (Mode Giao Diện Năm Mới Đếm Ngược + Lịch Dương/Âm Hằng Năm, Tối Ưu Noel 60fps & Chuyển Trang Chủ Tức Thì, Đại Tu 16 Minigame Tràn Viền + Phòng Chờ 2 Cột + `Cờ Tỷ Phú` 3D Isometric & `Tiến Lên` 3D Felt, Sửa Triệt Để Tải Game Ổ D: & `IceDM` Google Drive)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.39 (Siêu Phẩm `Bida 3D` Cross-Play PC & Điện Thoại, Mời Nhanh Bạn Bè Vào Phòng Online + Vé Mời Vượt Cấp Bậc, Kiến Trúc Online Lai WebSocket + REST Tự Phục Hồi, Đại Tu `Cuộc Đua Sao Chổi` & `Siêu Thú Ngân Hà` + Hệ Sinh Thái Tiện Ích Offline & Khóa Tải Bảo Trì)
+
+- **Siêu Phẩm Minigame 3D `Bida 3D (Real Pool)` — Cross-Play Online PC ↔ Điện Thoại:**
+  - **Đồ họa 3D WebGL sắc nét (`Three.js`):** Bàn bida chuẩn WPA 2:1 khoét 6 lỗ thật 3D, thành băng & cổ lỗ mượt, 16 viên bi phủ bóng Clearcoat, 4 màu mặt bàn & 5 mẫu cây cơ kèm chỉ số thực tế (`Lực` / `Xoáy` / `Ngắm`), tối ưu `60fps` trên cả PC lẫn Điện thoại.
+  - **Vật lý chính xác cao (`480Hz` + Continuous Swept TOI):** Hỗ trợ đầy đủ luật **8-Ball**, **9-Ball** và **Luyện Tập**, xoáy **Cule / Trô / Áp phê / Masse**, đẩy cơ trực tiếp bằng chuột (`Giữ Ctrl + Đẩy chuột`, `Giữ R` chỉnh Áp phê, `Alt` ẩn/hiện chuột, con lăn tinh chỉnh thép `E`) trên PC và **Rãnh đẩy ngón tay thật lực** + **Tự xoay ngang toàn màn hình** (tự khôi phục hướng dọc/ngang ban đầu khi thoát) trên Điện thoại.
+  - **Hệ thống 4 tầm nhìn tùy chọn theo phòng** (mặc định tắt đường ngắm mô phỏng & 2 góc trần nhà để giữ tính chuyên nghiệp), âm thanh va chạm biến thiên theo lực, đồng hồ 45 giây đồng bộ 2 máy tự phạt lỗi hết giờ (Ball-in-Hand) và Bảng Xếp Hạng Elo.
+- **Mời Nhanh Bạn Bè Vào Phòng Online & Kiến Trúc Online Lai (WebSocket + REST Tự Phục Hồi) Cho Toàn Bộ 21 Minigame:**
+  - **Mời nhanh Bạn bè chỉ với 1 chạm:** Ngay trong Phòng chờ Online của mọi Minigame, bấm **Mời bạn** để gửi lời mời trực tiếp cho bạn bè đang Online/Offline kèm trạng thái trực tiếp (`Đã mời` / `Đã vào` / `Từ chối`).
+  - **Thông báo lời mời nổi toàn ứng dụng & Vé mời 1 phiên vượt cấp bậc:** Người được mời nhận thông báo nổi ngay lập tức (kèm thanh đếm ngược 60s, nút **Chấp nhận** vào thẳng phòng & **Từ chối**) ở bất kỳ màn hình nào; **kể cả khi tài khoản chưa đủ cấp bậc vẫn vào phòng chơi bình thường** trong phiên được mời.
+  - **Kiến trúc Online Lai bền bỉ:** Dùng chung 1 WebSocket duy nhất mỗi phòng có giám sát Heartbeat chống treo socket di động, tách hàng đợi ưu tiên (`shot`/`sync_state`) khỏi luồng ngắm cơ 30Hz và lớp dự phòng REST tự phục hồi giúp trận đấu không bao giờ bị đứng bàn hay mất đồng bộ giữa PC và Điện thoại.
+- **Đại Tu Toàn Diện `Cuộc Đua Sao Chổi`, `Siêu Thú Ngân Hà` & `Cờ Tỷ Phú` (PC & Mobile):**
+  - **Tái hiện sát nguyên tác 100%** với bộ thẻ minh họa đầy đủ, luồng can thiệp/phản ứng chuẩn xác, lịch sử diễn biến theo vòng/ngày, Bot AI nâng cấp riêng cho từng game, biểu đồ biến động tài chính Cờ Tỷ Phú và **bố cục Mobile hoàn toàn mới** (gom nút vào Combobox `⚙ Menu ▾`, ngăn trượt tay bài lớn dễ đọc, bàn chơi tràn ≥80% màn hình không cắt xén).
+- **Tái Tổ Hợp Hệ Sinh Thái Tiện Ích Offline & Sửa Lỗi Cốt Lõi:**
+  - Gom nhóm tiện ích gọn gàng (*Video, Ảnh, Office/PDF, Âm thanh, Tiện ích & Ví Bí Mật AES-256-GCM*), bổ sung xuất `.mp4` và sửa thanh tua cho `IceSnap`, thêm nút **Khóa nút tải bảo trì (Admin, đồng bộ Cloud)**, sửa lịch sử xem phim `Ice KKP1`/`Ice Dub`, sửa nút Chơi bị kẹt trạng thái trên PC và sửa triệt để tương phản giao diện Sáng/Tối.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.38 (Mode Giao Diện Năm Mới Đếm Ngược + Lịch Dương/Âm Hằng Năm, Tối Ưu Noel 60fps & Chuyển Trang Chủ Tức Thì, Đại Tu 16 Minigame Tràn Viền + Phòng Chờ 2 Cột + `Cờ Tỷ Phú` 3D Isometric & `Tiến Lên` 3D Felt, Sửa Triệt Để Tải Game Ổ D: & `IceDM` Google Drive)
 
 - **Mode Giao Diện Sự Kiện Năm Mới (`New Year` — PC, Mobile & Android TV) & Tối Ưu Noel `60fps`:**
   - **Phối màu Hoàng Gia Sapphire + Vàng Kim 24K (60/40):** Ảnh nền đêm pháo hoa vàng kim, pháo hoa Canvas tối ưu GPU, viền rực rỡ trên Header/Footer/Thẻ và **Đồng hồ đếm ngược đến Giao Thừa ở chính giữa Header** (tự chuyển lời chúc **Happy New Year** trong 7 ngày đầu năm và tự động quay về đếm ngược cho năm kế tiếp từ `08/01`).
