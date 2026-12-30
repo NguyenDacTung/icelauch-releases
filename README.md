@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.39`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.39` (Mã phiên bản build: `versionCode 55`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.39` (Mã phiên bản build: `versionCode 55` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.40`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.40` (Mã phiên bản build: `versionCode 56`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.40` (Mã phiên bản build: `versionCode 56` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,34 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.39.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt đầy đủ, tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.39.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.40.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt 1-chạm (hỗ trợ cập nhật âm thầm 100% trong ứng dụng không bật cửa sổ cài đặt ngoài), tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.40.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.39`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.40`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.39 (Siêu Phẩm `Bida 3D` Cross-Play PC & Điện Thoại, Mời Nhanh Bạn Bè Vào Phòng Online + Vé Mời Vượt Cấp Bậc, Kiến Trúc Online Lai WebSocket + REST Tự Phục Hồi, Đại Tu `Cuộc Đua Sao Chổi` & `Siêu Thú Ngân Hà` + Hệ Sinh Thái Tiện Ích Offline & Khóa Tải Bảo Trì)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.40 (Chơi Online Siêu Nhanh WebRTC P2P UDP + Tự Phục Hồi, Bida 3D Âm Thanh Rơi Lỗ & Đối Thủ Thoát Phòng, Tiện Ích Mới `IceScan`, Tái Cấu Trúc `IceDocs` & `IceIsland` Kiểu PixelPerch PC-Only, `IceDrop` Lưu Tất Cả, Tối Giản Mobile & Cập Nhật PC Âm Thầm 100%)
+
+- **Kiến Trúc Online WebRTC P2P UDP Trực Tiếp (`⚡P2P`) + Tự Phục Hồi Cho Toàn Bộ 21 Minigame:**
+  - Nâng cấp toàn bộ tầng mạng Minigame sang **WebRTC P2P DataChannel qua UDP làm kênh chính** (kênh `ice_rel` đảm bảo thứ tự cho cú đánh/lượt chơi + kênh `ice_fast` không nghẽn cổ chai TCP cho ngắm cơ 30Hz & bi lăn 15Hz), tự động rơi về WebSocket dự phòng khi gặp tường lửa 4G và **tự động nâng cấp lại `⚡P2P` mỗi 6 giây** kèm bộ đệm ICE Candidate & lọc chống ping ảo >1000ms.
+  - **Bida 3D:** Bổ sung **âm thanh bi rơi vào lỗ 3 lớp** (va miệng lỗ, nảy rổ lưới, máng đáy) trên cả PC & Điện thoại, tối ưu hiệu năng WebGL mượt mà, nhãn trạng thái siêu gọn cho điện thoại (`⚡P2P 18ms` / `🌐WS 190ms`) và **hộp thoại khi đối thủ thoát phòng** cho phép chuyển mượt sang **Tiếp tục đánh với Bot** hoặc **Thoát phòng**.
+- **Hoàn Thiện Bố Cục, Bản Đồ & Độ Mượt 3 Boardgame (`Cờ Tỷ Phú`, `Cuộc Đua Sao Chổi`, `Siêu Thú Ngân Hà`) & Sửa Điều Hướng Quay Lại:**
+  - Triệt tiêu chồng chéo cụm nút Menu/Toàn màn hình & hộp thông báo không cần cuộn, thay 4 ảnh góc to Cờ Tỷ Phú bằng huy hiệu isometric gọn, khóa đúng tỷ lệ bản đồ `1.52:1` chuẩn PC cho Siêu Thú Ngân Hà và tối ưu FPS trên Mobile.
+  - Sửa triệt để nút **Quay lại** & **Breadcrumb** trên cả PC (kể cả `Mouse4`) và Android Back: quay đúng từng cấp `Đang chơi → Phòng chờ → Danh sách Minigame` và `Công cụ → Nhóm tiện ích → Tiện ích`.
+- **Tiện Ích Mới `IceScan` & Nâng Cấp Hệ Sinh Thái Tiện Ích Offline (`IceDocs`, `IceIsland`, `IceDrop` & Mobile Tối Giản):**
+  - **`IceScan` (Scan Nhiều Ảnh → PDF / Word / Ảnh — PC & Mobile):** Chụp camera liên tiếp hoặc chọn nhiều ảnh cùng lúc, 4 bộ lọc scan rõ nét, cắt gọn viền, xoay & sắp xếp trang, xuất **Gộp chung 1 tệp** hoặc **Xuất riêng từng tệp** và **Gửi thẳng sang `IceDocs`** trong 1 chạm.
+  - **`IceDocs`:** Bỏ toàn bộ sửa chữ trực tiếp trên PC & Mobile, tập trung vào **Xem nguyên bản** và **Quản lý trang PDF** (sắp xếp trang Lên/Xuống, chế độ Lưới sắp xếp, xoay 90°, xóa, ghép PDF, chuyển Word ↔ PDF).
+  - **`IceIsland` (Chỉ dành cho PC — Làm lại theo cảm hứng PixelPerch):** Cụm Dynamic Island 6 tab nổi cạnh trên màn hình Windows: **Media + sóng âm**, **File Shelf kéo thả tệp thật**, **Lịch sử Clipboard Windows**, **Hẹn giờ đếm ngược**, **Điều khiển Âm lượng / Độ sáng / CPU-RAM** và **Ghi chú nhanh** (ẩn hoàn toàn trên Mobile & TV).
+  - **`IceDrop` & Tối Giản Mobile:** Thêm thanh **Lưu tất cả**, huy hiệu **`✓ Đã lưu`** và giữ nút **Lưu lại** cho phép tải lại bất kỳ lúc nào; tối giản hoàn toàn giao diện nhóm Tiện ích trên điện thoại (gỡ toàn bộ 5 hàng nút thừa khi đã vào nhóm).
+- **Cập Nhật PC Âm Thầm 100% Trong Ứng Dụng:** Chuyển bộ cài Windows sang `oneClick` + `quitAndInstall(true, true)` giúp toàn bộ quá trình tải, cài đặt bản mới và khởi động lại diễn ra trọn vẹn bên trong giao diện Icelauch mà không bật cửa sổ cài đặt ngoài.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.39 (Siêu Phẩm `Bida 3D` Cross-Play PC & Điện Thoại, Mời Nhanh Bạn Bè Vào Phòng Online + Vé Mời Vượt Cấp Bậc, Kiến Trúc Online Lai WebSocket + REST Tự Phục Hồi, Đại Tu `Cuộc Đua Sao Chổi` & `Siêu Thú Ngân Hà` + Hệ Sinh Thái Tiện Ích Offline & Khóa Tải Bảo Trì)
 
 - **Siêu Phẩm Minigame 3D `Bida 3D (Real Pool)` — Cross-Play Online PC ↔ Điện Thoại:**
   - **Đồ họa 3D WebGL sắc nét (`Three.js`):** Bàn bida chuẩn WPA 2:1 khoét 6 lỗ thật 3D, thành băng & cổ lỗ mượt, 16 viên bi phủ bóng Clearcoat, 4 màu mặt bàn & 5 mẫu cây cơ kèm chỉ số thực tế (`Lực` / `Xoáy` / `Ngắm`), tối ưu `60fps` trên cả PC lẫn Điện thoại.
