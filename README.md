@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.40`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.40` (Mã phiên bản build: `versionCode 56`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.40` (Mã phiên bản build: `versionCode 56` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.41`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.41` (Mã phiên bản build: `versionCode 57`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.41` (Mã phiên bản build: `versionCode 57` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,32 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.40.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt 1-chạm (hỗ trợ cập nhật âm thầm 100% trong ứng dụng không bật cửa sổ cài đặt ngoài), tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.40.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.41.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt 1-chạm (hỗ trợ cập nhật âm thầm 100% trong ứng dụng không bật cửa sổ cài đặt ngoài), tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.41.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.40`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.41`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.40 (Chơi Online Siêu Nhanh WebRTC P2P UDP + Tự Phục Hồi, Bida 3D Âm Thanh Rơi Lỗ & Đối Thủ Thoát Phòng, Tiện Ích Mới `IceScan`, Tái Cấu Trúc `IceDocs` & `IceIsland` Kiểu PixelPerch PC-Only, `IceDrop` Lưu Tất Cả, Tối Giản Mobile & Cập Nhật PC Âm Thầm 100%)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.41 (Hệ Thống Bạn Bè · Chat Riêng · Kênh Thoại 0đ & Chia Sẻ Minigame Khóa Cấp Bậc, Hệ Thống 21 Cấp Rank Chuẩn Valorant + Animation Thăng/Tụt Hạng + Forfeit & Minigame Performance Mode, Chuẩn Hóa Bida 3D PC/Mobile + Kiểm Toán 7 Lỗi Vật Lý/Luật, 11 Tiện Ích Offline Mới + Game Boost & Cấu Hình Steam)
+
+- **Hệ Thống Bạn Bè, Chat Riêng & Kênh Tích Hợp Thoại `IceVoice` (0đ Realtime Broadcast):**
+  - Nhắn tin thời gian thực 0ms không polling DB, hỗ trợ gửi ảnh nén tối ưu & tệp nhỏ trực tiếp, tệp/ảnh dung lượng lớn tự động tạo thẻ nhận qua **`IceDrop P2P`** kèm ảnh xem trước và xác nhận 2 chiều; sao chép/lưu ảnh về máy trên cả PC & Mobile.
+  - Quản trị Kênh đầy đủ (đổi tên, mã mời mới, kích/cấm/mở cấm & cấm chat có thời hạn), thông báo trong ứng dụng & ngoài hệ thống (Windows/Android, cho phép hẹn giờ bật lại), bong bóng chat nổi và **Chia sẻ Game / Phim (chọn nguồn động `Ice ADM`, `Ice KKP1`, `Ice Dub`, `Ice YTB`) / Nhạc (`Ice YTM`, `Ice NCT`) / Tiện ích / Minigame** (tự khóa quyền mở đối với tài khoản chưa đủ cấp bậc).
+- **Hệ Thống 21 Cấp Rank Chuẩn Valorant (7 Bậc × 3 Cấp I · II · III), Elo FIDE, Forfeit & Tối Ưu FPS/RAM Minigame:**
+  - Thiết kế bộ **21 huy hiệu Rank riêng biệt** (từ *Sắt* đến *Cao Thủ*, phân hóa cấu trúc cấp I → II → III trên cùng chất liệu), hiện ngay góc thẻ Minigame sau khi đã thi đấu, xem bảng mốc điểm chi tiết ngay trong sảnh chờ và **animation chuyển đổi icon khi Thăng/Tụt hạng** ngay trong hộp thoại kết thúc trận.
+  - Áp dụng công thức **Elo FIDE + Pairwise đa thứ hạng** cho toàn bộ Minigame (phân biệt Online PvP / Bot Lv1–5 chống cày điểm / Bida thưởng `+25%` khi tắt tia ngắm & giảm dần điểm thắng đến `+0` ở bậc Cao Thủ nếu bật tia ngắm), bổ sung hộp thoại xác nhận **Thoát trận / Làm ván mới = Tính Thua (Forfeit)** và **Minigame Performance Mode** (tạm ngủ hiệu ứng nền & dọn RAM cache khi vào trận, vẫn giữ nguyên Nhạc nền & IceVoice).
+- **Chuẩn Hóa Bida 3D Đồng Nhất 100% PC ↔ Điện Thoại & Kiểm Toán Vật Lý:**
+  - Nâng trần lực lên `8.8 m/s`, tăng độ mịn con lăn tỉ mỉ lên `1/24×` (chế độ siêu mịn `1/12×`), viết lại hàm bắt lực đẩy cơ chuẩn xác không hụt lực khi dừng tay, bổ sung **Giữ `R` + cuộn chuột chỉnh Độ cao cơ (`0°–35°`)** trên PC, thu gọn nút Áp phê Mobile chỉ còn icon, thêm **Adaptive DPR & Shadow-Map 30Hz** chống tụt FPS và sửa triệt để 7 lỗi vật lý/luật (`Spin-Induced Throw`, chống đặt đè bi khi lỗi, luật đề-pa ≥ 2 bi chạm băng, đồng bộ Online 2 chiều).
+- **11 Tiện Ích Offline 0đ Mới, Game Boost 2 Cấp, Cấu Hình Steam & Sửa Lỗi Cốt Lõi:**
+  - Bổ sung 11 tiện ích mới (`IceConvert`, `IceText OCR+STT`, `IceCompare`, `IceRename`, `IceColorPick`, `IceBoard`, `IceAudioLab`, `IceDiagram`, `IceCrypt`, `IceMetadata`, `IceSnippet`), `IceIsland` Native Win32 siêu nhẹ, tìm kiếm tiện ích thông minh tức thì theo mô tả, **Game Boost 2 cấp** dọn RAM khi chơi Game PC, **Cấu hình Game chuẩn Steam + Kiểm tra máy chơi được không (0–100 điểm)**, ghi chú phiên bản tách riêng PC/Mobile/TV và sửa triệt để tất cả các nút Lưu (Thư viện / Yêu thích) đồng bộ Cloud, đăng nhập đa định dạng & đặt lại mật khẩu qua Admin.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.40 (Chơi Online Siêu Nhanh WebRTC P2P UDP + Tự Phục Hồi, Bida 3D Âm Thanh Rơi Lỗ & Đối Thủ Thoát Phòng, Tiện Ích Mới `IceScan`, Tái Cấu Trúc `IceDocs` & `IceIsland` Kiểu PixelPerch PC-Only, `IceDrop` Lưu Tất Cả, Tối Giản Mobile & Cập Nhật PC Âm Thầm 100%)
 
 - **Kiến Trúc Online WebRTC P2P UDP Trực Tiếp (`⚡P2P`) + Tự Phục Hồi Cho Toàn Bộ 21 Minigame:**
   - Nâng cấp toàn bộ tầng mạng Minigame sang **WebRTC P2P DataChannel qua UDP làm kênh chính** (kênh `ice_rel` đảm bảo thứ tự cho cú đánh/lượt chơi + kênh `ice_fast` không nghẽn cổ chai TCP cho ngắm cơ 30Hz & bi lăn 15Hz), tự động rơi về WebSocket dự phòng khi gặp tường lửa 4G và **tự động nâng cấp lại `⚡P2P` mỗi 6 giây** kèm bộ đệm ICE Candidate & lọc chống ping ảo >1000ms.
