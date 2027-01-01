@@ -1,9 +1,9 @@
 # Icelauch - Trình Quản Lý Game & Rạp Giải Trí Đa Nền Tảng (Windows, Mobile & Android TV)
 
 **Phiên bản phát hành:** 
-- 🖥️ **Windows PC (Standard & Lite):** `v1.2.41`
-- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.41` (Mã phiên bản build: `versionCode 57`)
-- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.41` (Mã phiên bản build: `versionCode 57` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
+- 🖥️ **Windows PC (Standard & Lite):** `v1.2.42`
+- 📱 **Android Điện Thoại (Standard & Lite):** `v1.2.42` (Mã phiên bản build: `versionCode 58`)
+- 📺 **Android TV Edition (Độc lập `com.icelauch.tv`):** `v1.2.42` (Mã phiên bản build: `versionCode 58` — Đồng nhất số phiên bản với PC/Điện thoại, giữ nguyên ứng dụng độc lập & kênh Auto-Update riêng `latest-tv.json`)
 
 **Hệ điều hành hỗ trợ:** 
 - 🖥️ **Windows 10 / 11 (64-bit)** (Bản Cài Đặt NSIS Setup, Bản Di Động Portable & Bản Siêu Nhẹ Rust/Tauri Lite)
@@ -20,17 +20,36 @@ Bạn chỉ cần truy cập trang GitHub Releases công khai của dự án đ�
 👉 **[Tải Bản Cài Đặt Icelauch Mới Nhất Trên GitHub Releases](https://github.com/NguyenDacTung/icelauch-releases/releases)**
 
 Tại trang Releases, bạn sẽ có đầy đủ các file cài đặt tương ứng với từng thiết bị (mỗi phiên bản đều hỗ trợ **tự động cập nhật riêng biệt**):
-- **`Icelauch-Setup-1.2.41.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt 1-chạm (hỗ trợ cập nhật âm thầm 100% trong ứng dụng không bật cửa sổ cài đặt ngoài), tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
-- **`Icelauch-Portable-1.2.41.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
+- **`Icelauch-Setup-1.2.42.exe` (Windows PC Tiêu Chuẩn):** Bộ cài đặt 1-chạm (hỗ trợ cập nhật âm thầm 100% trong ứng dụng không bật cửa sổ cài đặt ngoài), tự động tạo shortcut Desktop/Start Menu và tự động cập nhật (`latest.yml`).
+- **`Icelauch-Portable-1.2.42.exe` (Windows Portable):** 1 file duy nhất chạy ngay không cần cài đặt.
 - **`Icelauch_Lite.exe` (Windows Siêu Nhẹ - Rust/Tauri v2):** Dung lượng nhỏ (~12MB), khởi động tức thì, tự động cập nhật theo kênh Lite (`latest-lite.json`).
 - **`Icelauch-phone.apk` (Android Điện Thoại - Bản Tiêu Chuẩn):** File APK tối ưu thao tác chạm 1 tay, cử chỉ vuốt mượt mà và tự động cập nhật bản Standard.
 - **`Icelauch_Lite-phone.apk` (Android Điện Thoại - Bản Siêu Nhẹ):** Cài song song độc lập với bản tiêu chuẩn, tự động cập nhật theo kênh Lite.
-- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.41`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
+- **`Icelauch-tv.apk` (Android TV / TV Box / Máy Chiếu — Bản Độc Lập `v1.2.42`):** Ứng dụng Android TV độc lập (`com.icelauch.tv`), điều khiển 100% bằng Remote TV (D-pad), tích hợp Native Media3 ExoPlayer, **Tiện Ích phòng khách (`IceCast`, `IceKaraoke`, `IceAmbient`, `IceDrop`)**, **Mode Giao Diện Sự Kiện Noel & Năm Mới**, đăng nhập nhanh bằng Mã 6 số/QR và tự động cập nhật theo kênh riêng (`latest-tv.json`).
 - **`Icelauch-universal.apk` (Android Phổ Quát):** File APK dùng chung cho thiết bị Android.
 
 ---
 
-## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.41 (Hệ Thống Bạn Bè · Chat Riêng · Kênh Thoại 0đ & Chia Sẻ Minigame Khóa Cấp Bậc, Hệ Thống 21 Cấp Rank Chuẩn Valorant + Animation Thăng/Tụt Hạng + Forfeit & Minigame Performance Mode, Chuẩn Hóa Bida 3D PC/Mobile + Kiểm Toán 7 Lỗi Vật Lý/Luật, 11 Tiện Ích Offline Mới + Game Boost & Cấu Hình Steam)
+## 2. Các Nâng Cấp Nổi Bật Trong Phiên Bản v1.2.42 (Quản Trị Bật/Tắt 8 Thể Loại Nguồn Cloud cho Admin, 12 Nguồn Giải Trí Mới Ưu Tiên Tiếng Việt + Khiên Bảo Mật Chống Quảng Cáo Vi Phạm, Bida 3D 4 Mức Đồ Họa 30–120 FPS + Hiệu Chỉnh Lực Chuẩn Thực Tế & Sửa Mất Tia Vàng, Đồng Bộ Cloud Rank Minigame & Tối Ưu Trang Chủ 60fps)
+
+- **Bảng Quản Trị Bật/Tắt Nguồn Giải Trí Cloud Cho Admin (PC • Mobile • Android TV) & Sửa Lỗi Nhảy Nguồn:**
+  - Admin có thể bật/tắt mọi nguồn giải trí (đủ 8 thể loại: *Phim, Nhạc, Bóng đá, TV, Sách nói, Podcast, Truyện tranh, Truyện chữ*) ngay trong Cài đặt mà không cần sửa mã nguồn, kèm nút ẩn/hiện cả nhóm, kiểm tra nguồn sống và đồng bộ tức thì lên Cloud.
+  - Khi nguồn bị tắt, nguồn tự ẩn khỏi Bộ chọn nguồn, `IceWatch`, Bộ chọn Chia sẻ và Android TV; các thẻ đã chia sẻ trước đó vẫn giữ nguyên dữ liệu lịch sử/playlist nhưng hiển thị trạng thái *"Tạm thời không thể truy cập"*. Khi toàn bộ nguồn của 1 thể loại bị tắt, thể loại đó tự ẩn khỏi thanh công cụ trái trên cả 3 thiết bị.
+  - Khắc phục triệt để lỗi nhảy ngược nguồn giải trí khi thoát và mở lại ứng dụng.
+- **Mở Rộng 12 Nguồn Giải Trí Mới Ưu Tiên Tiếng Việt Kèm Khiên Bảo Mật (0 Lộ Dữ Liệu Người Dùng):**
+  - **Phim:** `Ice Lồng Tiếng` & `Ice Thuyết Minh` (đầy đủ lịch sử xem, tiến độ & Playlist Cloud trên PC/Mobile/TV; giữ nguyên Mini-Player khi duyệt nguồn khác và nút Phóng to quay đúng tab/nguồn gốc).
+  - **Âm Nhạc:** `Ice Zing` (tự động dự phòng mượt sang `Ice NCT` / `Ice YTM`) & `Ice Audius` (đa máy chủ dự phòng) kèm đầy đủ Playlist Cloud trên PC/Mobile và phát trực tiếp trên Android TV.
+  - **Bóng Đá & Truyền Hình:** `Ice Sport VN`, `Ice Sport Global`, `Ice Match VN` (Trực tiếp BLV VN, Phát lại Full Trận 90' & Highlight, sửa triệt để lỗi chuyển nguồn trên PC/Mobile/TV) và `Ice TV All-in-One` kèm **đồng bộ Cloud Kênh TV yêu thích**.
+  - **Sách Nói, Podcast & Truyện:** `Ice Audio VN`, `Ice Talk VN`, `Ice Komi` & `Ice LightNovel` kế thừa đầy đủ Tủ truyện/Playlist/Tiến độ Cloud; toàn bộ nguồn đi qua **Khiên bảo mật** chặn quảng cáo cá độ/18+/popup độc hại và gỡ sạch cookie/token người dùng.
+- **Nâng Cấp Bida 3D (4 Mức Đồ Họa 30–120 FPS, Công Bằng Cơ Chế, Biên Độ Lực Thực Tế & Sửa Tia Vàng):**
+  - Bổ sung 4 mức chất lượng đồ họa lưu riêng từng thiết bị (`Thấp 30 FPS`, `Trung bình 60 FPS`, `Cao 60 FPS`, `Cực cao 120 FPS`) cho cả PC và Điện thoại.
+  - Sửa lỗi substep 30 FPS đảm bảo tốc độ & cơ chế **công bằng 100%** ở mọi mức đồ họa, mở rộng biên độ kéo cơ (~250px) & đường cong tốc độ chuẩn thực tế (`p^1.75`, `MU_ROLL 0.0185`) đồng nhất PC = Mobile, và sửa triệt để lỗi mất đường ngắm mô phỏng màu vàng do Frustum Culling.
+- **Đồng Bộ Cloud Rank Minigame & Tối Ưu Giao Diện PC:**
+  - Đồng bộ 2 chiều điểm Elo & cấp bậc Rank Minigame theo tài khoản trên Cloud giữa mọi thiết bị; sửa thanh phát nhạc `MiniPlayer` PC không còn chồng chéo nút; tối ưu cuộn dọc Trang Chủ PC mượt 60fps; và chỉ đánh giá điểm cấu hình khi Game PC thực sự đã có thông số tối thiểu/đề xuất.
+
+---
+
+## 3. Các Nâng Cấp Trong Phiên Bản v1.2.41 (Hệ Thống Bạn Bè · Chat Riêng · Kênh Thoại 0đ & Chia Sẻ Minigame Khóa Cấp Bậc, Hệ Thống 21 Cấp Rank Chuẩn Valorant + Animation Thăng/Tụt Hạng + Forfeit & Minigame Performance Mode, Chuẩn Hóa Bida 3D PC/Mobile + Kiểm Toán 7 Lỗi Vật Lý/Luật, 11 Tiện Ích Offline Mới + Game Boost & Cấu Hình Steam)
 
 - **Hệ Thống Bạn Bè, Chat Riêng & Kênh Tích Hợp Thoại `IceVoice` (0đ Realtime Broadcast):**
   - Nhắn tin thời gian thực 0ms không polling DB, hỗ trợ gửi ảnh nén tối ưu & tệp nhỏ trực tiếp, tệp/ảnh dung lượng lớn tự động tạo thẻ nhận qua **`IceDrop P2P`** kèm ảnh xem trước và xác nhận 2 chiều; sao chép/lưu ảnh về máy trên cả PC & Mobile.
